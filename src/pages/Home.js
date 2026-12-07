@@ -9,8 +9,8 @@ import { icon } from "../utils/helpers.js";
 export function Home(productos = []) {
   const destacados = negocios.filter(n => n.destacado);
 
-  const emojisIzquierda = ['👨‍🔧', '👩‍🍳', '👷‍♂️', '👨‍🌾', '💇‍♀️', '👨‍🎨', '👨‍⚕️'];
-  const emojisDerecha = ['👩‍💻', '👨‍💼', '👩‍🚀', '👨‍🏫', '🕵️‍♂️', '🦸‍♀️', '👩‍🔬'];
+  const emojisIzquierda = ['👗','👨‍🔧', '👩‍🍳', '👷‍♂️', '👨‍🌾', '💇‍♀️', '👨‍🎨', '👨‍⚕️','🍔','🎅🏼'];
+  const emojisDerecha = ['🎄','👩‍💻', '👨‍💼', '👩‍🚀', '👨‍🏫', '🕵️‍♂️', '🦸‍♀️', '👩‍🔬','🛍️','🌲'];
   
   const emojiRandomIzq = emojisIzquierda[Math.floor(Math.random() * emojisIzquierda.length)];
   const emojiRandomDer = emojisDerecha[Math.floor(Math.random() * emojisDerecha.length)];
@@ -88,6 +88,16 @@ export function Home(productos = []) {
         </div>
 
         <!-- Opciones / Botones Links -->
+
+        
+        <a href="/descuentos" data-link class="group flex items-center justify-between bg-white hover:bg-amber-50 text-slate-900 font-bold px-5 py-3.5 rounded-2xl shadow-md transition-all duration-200 hover:scale-[1.02] hover:shadow-lg border border-amber-200/50">
+            <span class="flex items-center gap-3 text-base">
+              <span class="text-xl">🎅🏼</span> Ver Descuentos Navideños <span class="text-amber-600 text-xl">🌲</span>
+            </span>
+            <span class="text-slate-400 group-hover:text-[#2563EB] group-hover:translate-x-1 transition-all">➔</span>
+        </a>
+
+
         <div class="flex flex-col gap-3">
           <a href="/directorio" data-link class="group flex items-center justify-between bg-white hover:bg-amber-50 text-slate-900 font-bold px-5 py-3.5 rounded-2xl shadow-md transition-all duration-200 hover:scale-[1.02] hover:shadow-lg border border-amber-200/50">
             <span class="flex items-center gap-3 text-base">
@@ -106,13 +116,6 @@ export function Home(productos = []) {
           <a href="/directorio?categoria=cajita" data-link class="group flex items-center justify-between bg-white hover:bg-amber-50 text-slate-900 font-bold px-5 py-3.5 rounded-2xl shadow-md transition-all duration-200 hover:scale-[1.02] hover:shadow-lg border border-amber-200/50">
             <span class="flex items-center gap-3 text-base">
               <span class="text-xl">📦</span> Pedir Una Cajita <span class="text-red-500 text-xl">💖</span>
-            </span>
-            <span class="text-slate-400 group-hover:text-[#2563EB] group-hover:translate-x-1 transition-all">➔</span>
-          </a>
-
-          <a href="/descuentos" data-link class="group flex items-center justify-between bg-white hover:bg-amber-50 text-slate-900 font-bold px-5 py-3.5 rounded-2xl shadow-md transition-all duration-200 hover:scale-[1.02] hover:shadow-lg border border-amber-200/50">
-            <span class="flex items-center gap-3 text-base">
-              <span class="text-xl">🎅🏼</span> Ver Descuentos Navideños <span class="text-amber-600 text-xl">🌲</span>
             </span>
             <span class="text-slate-400 group-hover:text-[#2563EB] group-hover:translate-x-1 transition-all">➔</span>
           </a>
