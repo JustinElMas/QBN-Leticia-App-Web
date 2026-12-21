@@ -12,7 +12,7 @@ export function Navbar() {
           <a href="/" data-link class="text-sm font-semibold text-slate-600 hover:text-slate-950">Inicio</a>
           <a href="/directorio" data-link class="text-sm font-semibold text-slate-600 hover:text-slate-950">Directorio</a>
           <a href="/categorias" data-link class="text-sm font-semibold text-slate-600 hover:text-slate-950">Categorías</a>
-          <a href="#como-funciona" class="text-sm font-semibold text-slate-600 hover:text-slate-950">Cómo funciona</a>
+          <a href="https://registratunegocioqbn.netlify.app/how_to_start.html" class="text-sm font-semibold text-slate-600 hover:text-slate-950">Cómo funciona</a>
         </nav>
         <div class="flex items-center gap-2">
           <a href="/descuentos" data-link class="hidden rounded-xl bg-slate-950 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-slate-950/10 hover:bg-indigo-700 sm:inline-flex">Ver ofertas</a>

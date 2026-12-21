@@ -48,7 +48,7 @@ export function Home(productos = []) {
             Quiero Comprar
           </button>
           
-          <a href="https://wa.me/573138958098?text=Hola,%20quiero%20registrar%20mi%20negocio%20en%20el%20directorio" 
+          <a href="https://registratunegocioqbn.netlify.app/" 
              target="_blank" 
              rel="noopener noreferrer" 
              class="rounded-[2rem] border-[1.5px] border-white bg-transparent px-10 py-3.5 text-base font-semibold text-white transition-transform hover:scale-105 hover:bg-white/10 text-center inline-block">
