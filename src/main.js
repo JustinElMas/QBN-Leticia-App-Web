@@ -1,35 +1,51 @@
 import "./style.css";
-import { Navbar, initNavbar } from './components/Navbar.js';
+import { Navbar, initNavbar } from "./components/Navbar.js";
 import { Footer } from "./components/Footer.js";
 import { Home } from "./pages/Home.js";
 import { Directorio, initStickyFilter, initDirectorioEvents } from "./pages/Directorio.js";
-//import { Directorio, renderResults, initStickyFilter } from "./pages/Directorio.js";
 import { Categorias } from "./pages/Categorias.js";
 import { Negocio } from "./pages/Negocio.js";
 import { NotFound } from "./pages/NotFound.js";
 import { DescuentosView, initDescuentosLogic } from "./pages/Descuentos.js";
 import { getRoute } from "./router/router.js";
 import { negocios } from "./data/negocios.js";
-import { promocionesOnline } from './data/promocionesOnline.js';
-
-// 1. IMPORTAMOS EL GLOBAL LOADER
-import { GlobalLoader } from "./components/GlobalLoader.js"; // Ajusta la ruta a tu carpeta
+import { promocionesOnline } from "./data/promocionesOnline.js";
+import { GlobalLoader } from "./components/GlobalLoader.js";
 
 const app = document.querySelector("#app");
 const todosLosProductos = promocionesOnline || [];
 
+if ("scrollRestoration" in window.history) {
+  window.history.scrollRestoration = "manual";
+}
+
+function resetScrollToTop() {
+  const html = document.documentElement;
+  const prevBehavior = html.style.scrollBehavior;
+
+  html.style.scrollBehavior = "auto";
+  window.scrollTo(0, 0);
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+
+  requestAnimationFrame(() => {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+    html.style.scrollBehavior = prevBehavior;
+  });
+}
 
 function initApp() {
-  // Renderizamos con loader en la carga inicial de la aplicación
   renderWithLoader();
 }
 
-// 2. FUNCIÓN PARA MOSTRAR EL LOADER MIENTRAS RENDERIZA CADA VISTA
 function renderWithLoader() {
   const loader = GlobalLoader();
   document.body.appendChild(loader);
+  resetScrollToTop();
 
-setTimeout(() => {
+  setTimeout(() => {
     try {
       render();
     } catch (error) {
@@ -38,13 +54,16 @@ setTimeout(() => {
       if (loader && typeof loader.hide === "function") {
         loader.hide();
       }
+      // Espera a que termine el fade-out de 500ms del loader para fijar el scroll arriba
+      setTimeout(() => {
+        resetScrollToTop();
+      }, 520);
     }
-  }, 2000);// Duración de 2.5 segundos (entre 2 y 3 segundos)
+  }, 2000);
 }
 
 function render() {
   try {
-    // 1. Obtenemos las variables de la ruta asegurando valores por defecto
     const route = getRoute() || {};
     const path = route.path || "/";
     const params = route.params || new URLSearchParams();
@@ -69,9 +88,11 @@ function render() {
       content = NotFound();
     }
 
-    app.innerHTML = `${typeof Navbar === 'function' ? Navbar() : ''}<main>${content}</main>${typeof Footer === 'function' ? Footer() : ''}`;
+    app.innerHTML = `${typeof Navbar === "function" ? Navbar() : ""}<main>${content}</main>${typeof Footer === "function" ? Footer() : ""}`;
 
-    if (typeof initNavbar === 'function') initNavbar();
+    resetScrollToTop();
+
+    if (typeof initNavbar === "function") initNavbar();
     bindEvents();
 
     if (path === "/") initTypewriter();
@@ -80,7 +101,6 @@ function render() {
       initDirectorioEvents(categoriaParam);
     }
     if (path === "/descuentos") initDescuentosLogic(todosLosProductos);
-
   } catch (error) {
     console.error("🚨 ERROR CRÍTICO EN RENDER:", error);
     app.innerHTML = `<main class="py-20 text-center px-4"><h2 class="text-2xl text-red-600 font-bold">Error al cargar la página</h2></main>`;
@@ -89,12 +109,12 @@ function render() {
 
 function navigate(url) {
   history.pushState({}, "", url);
-  // 3. Al cambiar de ruta invocamos la versión con loader
+  resetScrollToTop();
   renderWithLoader();
 }
 
 function bindEvents() {
-  document.querySelectorAll("[data-link]").forEach(link => {
+  document.querySelectorAll("[data-link]").forEach((link) => {
     link.addEventListener("click", (e) => {
       const href = link.getAttribute("href");
       if (!href || href.startsWith("#") || link.target === "_blank") return;
@@ -104,66 +124,66 @@ function bindEvents() {
   });
 }
 
-// Agrega esto en tu archivo principal de JavaScript (ej. main.js o index.js donde cargues las rutas)
-document.addEventListener('click', function(e) {
-  // Abrir modal
-  if (e.target && e.target.id === 'open-comprar-modal') {
-    const modal = document.getElementById('comprar-modal');
-    const modalContent = document.getElementById('comprar-modal-content');
+document.addEventListener("click", function (e) {
+  if (e.target && e.target.id === "open-comprar-modal") {
+    const modal = document.getElementById("comprar-modal");
+    const modalContent = document.getElementById("comprar-modal-content");
     if (modal && modalContent) {
-      modal.classList.remove('opacity-0', 'pointer-events-none');
-      modalContent.classList.remove('scale-95');
-      modalContent.classList.add('scale-100');
+      modal.classList.remove("opacity-0", "pointer-events-none");
+      modalContent.classList.remove("scale-95");
+      modalContent.classList.add("scale-100");
     }
   }
 
-  // Cerrar modal con el botón X o al hacer clic fuera
-  if ((e.target && e.target.id === 'close-comprar-modal') || (e.target && e.target.id === 'comprar-modal')) {
-    const modal = document.getElementById('comprar-modal');
-    const modalContent = document.getElementById('comprar-modal-content');
+  if (
+    (e.target && e.target.id === "close-comprar-modal") ||
+    (e.target && e.target.id === "comprar-modal")
+  ) {
+    const modal = document.getElementById("comprar-modal");
+    const modalContent = document.getElementById("comprar-modal-content");
     if (modal && modalContent) {
-      modal.classList.add('opacity-0', 'pointer-events-none');
-      modalContent.classList.remove('scale-100');
-      modalContent.classList.add('scale-95');
+      modal.classList.add("opacity-0", "pointer-events-none");
+      modalContent.classList.remove("scale-100");
+      modalContent.classList.add("scale-95");
     }
   }
 
-  // Cerrar al hacer clic en un enlace del modal
-  if (e.target.closest('#comprar-modal a[data-link]')) {
-    const modal = document.getElementById('comprar-modal');
-    const modalContent = document.getElementById('comprar-modal-content');
+  if (e.target.closest("#comprar-modal a[data-link]")) {
+    const modal = document.getElementById("comprar-modal");
+    const modalContent = document.getElementById("comprar-modal-content");
     if (modal && modalContent) {
-      modal.classList.add('opacity-0', 'pointer-events-none');
-      modalContent.classList.remove('scale-100');
-      modalContent.classList.add('scale-95');
+      modal.classList.add("opacity-0", "pointer-events-none");
+      modalContent.classList.remove("scale-100");
+      modalContent.classList.add("scale-95");
     }
   }
 });
 
-// Cerrar con la tecla Escape
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    const modal = document.getElementById('comprar-modal');
-    const modalContent = document.getElementById('comprar-modal-content');
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    const modal = document.getElementById("comprar-modal");
+    const modalContent = document.getElementById("comprar-modal-content");
     if (modal && modalContent) {
-      modal.classList.add('opacity-0', 'pointer-events-none');
-      modalContent.classList.remove('scale-100');
-      modalContent.classList.add('scale-95');
+      modal.classList.add("opacity-0", "pointer-events-none");
+      modalContent.classList.remove("scale-100");
+      modalContent.classList.add("scale-95");
     }
   }
-}); 
+});
 
 function initTypewriter() {
   const target = document.getElementById("typewriter-text");
   if (!target) return;
   const texts = ["tiendas", "servicios", "restaurantes", "locales"];
-  let textIndex = 0, charIndex = 0, isDeleting = false;
+  let textIndex = 0,
+    charIndex = 0,
+    isDeleting = false;
 
   function type() {
     const currentTarget = document.getElementById("typewriter-text");
     if (!currentTarget) return;
     const currentWord = texts[textIndex];
-    
+
     if (isDeleting) {
       currentTarget.textContent = currentWord.substring(0, charIndex - 1);
       charIndex--;
@@ -176,7 +196,7 @@ function initTypewriter() {
     if (!isDeleting && charIndex === currentWord.length) {
       speed = 2000;
       isDeleting = true;
-    } else if (isDeleting && charIndex === 0) { // 👈 Corregido aquí (===)
+    } else if (isDeleting && charIndex === 0) {
       isDeleting = false;
       textIndex = (textIndex + 1) % texts.length;
       speed = 500;

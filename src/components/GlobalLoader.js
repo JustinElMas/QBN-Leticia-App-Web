@@ -1,6 +1,53 @@
 // 👇 Importa la imagen directamente como módulo de JS/Vite
 const logoNavidad = "/media/qbn-Navidad.png";
 
+const LOADING_MESSAGES = [
+  "Natillas y Buñuelos una delicia",
+  "Navidad en familia es lo mejor",
+  "Anton tiru riru riru Anton tiro riru ra",
+  "Nuestra primera Navidad Juntos",
+];
+
+const STORAGE_KEY = "qbn_loader_msg_index_v2";
+let memoryIndex = 0;
+
+function getNextMessage() {
+  let index = memoryIndex;
+
+  try {
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (saved !== null) {
+      const parsed = Number.parseInt(saved, 10);
+      if (!Number.isNaN(parsed) && parsed >= 0) {
+        index = parsed;
+      }
+    }
+  } catch {
+    // Fallback en memoria si localStorage no está disponible
+  }
+
+  const message = LOADING_MESSAGES[index % LOADING_MESSAGES.length];
+  const nextIndex = (index + 1) % LOADING_MESSAGES.length;
+  memoryIndex = nextIndex;
+
+  try {
+    window.localStorage.setItem(STORAGE_KEY, String(nextIndex));
+  } catch {
+    // Ignorar errores de cuota o modo privado restrictivo
+  }
+
+  return message;
+}
+
+function escapeHtml(text) {
+  return String(text)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
 export function GlobalLoader() {
   // Evitar duplicados si se llama rápidamente
   const existingLoader = document.getElementById("global-loader");
@@ -10,6 +57,8 @@ export function GlobalLoader() {
 
   // Bloqueamos el scroll del body mientras carga
   document.body.classList.add("hidden-snack");
+
+  const currentMessage = escapeHtml(getNextMessage());
 
   const loader = document.createElement("div");
   loader.id = "global-loader";
@@ -30,9 +79,9 @@ export function GlobalLoader() {
       <!-- Texto con fuente Outfit weight 500 y puntos suaves -->
       <div class="loader-copy">
         <h2 class="loader-headline-outfit">
-          <span class="headline-top">"En esta <span class="navidad-word">NAVIDAD</span>,</span>
+          <span class="headline-top">"${currentMessage}"</span>
           <span class="headline-bottom">
-            Sácale una sonrisa a tu bolsillo" <span class="brand-smile">:D</span>
+            <span class="brand-smile">:D</span>
             <span class="smooth-dots" aria-hidden="true">
               <span class="smooth-dot">.</span>
               <span class="smooth-dot">.</span>
