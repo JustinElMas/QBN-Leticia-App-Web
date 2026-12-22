@@ -739,4 +739,45 @@ export const negocios = [
     "festivos": "Domingos y festivos: 9:00 am - 6:00 pm"
   }
   },
+  {
+  "id": 18,
+  "slug": "tierras-amazonicas",
+  "nombre": "Bar Restaurante Tierras Amazónicas",
+  "categoria": "Restaurantes y Cafés",
+  "categoriaId": "restaurantes",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 5,
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPropgBwaolKpcJo2BmuPJbpzRURWzSoNWH_bjTMbyxUxYkgQpNFZK54M&s=10",
+  "portada": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/f2/65/8c/photo0jpg.jpg?w=1200&h=1200&s=1",
+  "descripcion": "👨🏼‍🍳Cocina de autor basada en la cultura amazónica.\n🖼Somos un ambiente galería e impulsamos artistas locales para que puedan exhibir su trabajo🎨",
+  "servicios": [
+    "RESTAURANTE",
+    "COMIDAS TIPICAS DEL AMAZONAS",
+    "BAR",
+    "EVENTOS"
+  ],
+  "galeria": [
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtOj8qw4siVVbBDLQlEp0hKgukf97fFmbCoy_VuNoYiXs6DQq_eys2t_I&s=10",
+    "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/2025/06/restaurantes-tierras-amazonicas-Tucunare-Frito.jpg",
+    "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/2025/06/restaurantes-tierras-amazonicas-Medallon-al-grille.jpg",
+    "https://images.happycow.net/venues/1024/30/03/hcmp300340_2549858.jpeg"
+  ],
+  "contacto": {
+    "telefono": "",
+    "whatsapp": "",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "LETICIA",
+    "departamento": "AMAZONAS",
+    "direccion": "Calle 8 #7-50, Leticia, Amazonas 910001",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.6892366685367!2d-69.9390359140292!3d-4.214833858052262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f14e8fd16c95%3A0x61ccf4d74014ae0e!2sBar%20Restaurante%20Tierras%20Amaz%C3%B3nicas!5e0!3m2!1ses-419!2sco!4v1797938727709!5m2!1ses-419!2sco"
+  },
+  "horario": {
+    "Abrimos": "11:30 a.m. a 9:00  p.m.",
+    "festivos": ""
+  }
+}
 ];
