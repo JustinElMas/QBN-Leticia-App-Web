@@ -743,7 +743,7 @@ export const negocios = [
   "id": 18,
   "slug": "tierras-amazonicas",
   "nombre": "Bar Restaurante Tierras Amazónicas",
-  "categoria": "Restaurantes y Cafés",
+  "categoria": "Restaurantes y Comida",
   "categoriaId": "restaurantes",
   "template": "general",
   "verificado": true,
@@ -751,7 +751,7 @@ export const negocios = [
   "rating": 5,
   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPropgBwaolKpcJo2BmuPJbpzRURWzSoNWH_bjTMbyxUxYkgQpNFZK54M&s=10",
   "portada": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/f2/65/8c/photo0jpg.jpg?w=1200&h=1200&s=1",
-  "descripcion": "👨🏼‍🍳Cocina de autor basada en la cultura amazónica.\n🖼Somos un ambiente galería e impulsamos artistas locales para que puedan exhibir su trabajo🎨",
+  "descripcion": "Bar Restaurante Tierras Amazónicas es un reconocido restaurante y bar en el centro de Leticia, Amazonas, especializado en cocina de autor que fusiona la gastronomía tradicional de la triple frontera (Colombia, Brasil y Perú).",
   "servicios": [
     "RESTAURANTE",
     "COMIDAS TIPICAS DEL AMAZONAS",
@@ -765,8 +765,8 @@ export const negocios = [
     "https://images.happycow.net/venues/1024/30/03/hcmp300340_2549858.jpeg"
   ],
   "contacto": {
-    "telefono": "",
-    "whatsapp": "",
+    "telefono": "85924748",
+    "whatsapp": "314 3956198",
     "email": ""
   },
   "ubicacion": {
