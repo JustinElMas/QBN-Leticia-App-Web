@@ -778,6 +778,47 @@ export const negocios = [
   "horario": {
     "Abrimos": "11:30 a.m. a 9:00  p.m.",
     "festivos": ""
+  },
+},
+{
+  "id": 19,
+  "slug": "mundo-amazonico",
+  "nombre": "Parque Ecológico Mundo Amazónico",
+  "categoria": "Atracciones Turisticas",
+  "categoriaId": "turismo",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 4.8,
+  "logo": "https://delamazonas.com/wp-content/uploads/2020/11/8143819547_a12fc9671d_c.jpg",
+  "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-NVL77tsjvZ6DFmv0mtP7H7XQoHRGVcH4Hm69HHy_T14Lb5Lh2XPJxpSF&s=10",
+  "descripcion": "El Parque Ecológico Mundo Amazónico es una reserva natural privada y centro de educación ambiental ubicado a unos 21 minutos en vehículo desde el centro de Leticia, Amazonas.",
+  "servicios": [
+    "TURISMO",
+    "AVISTAMIENTO DE AVES",
+    "CAMINATAS ECOLOGICAS",
+    "MUSEO"
+  ],
+  "galeria": [
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgZi0A1Fbo97tLjhK7n-VFtyJw9K-CmEsS-orgd5sjuc6FBf4UiUMWs_I_&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0liPcn_iIl0yuoXWo_ZOTOCi4FUVyc72deyxBHlS4i2OrQkSHna3lI3&s=10",
+    "https://f.civitatis.com/colombia/leticia/galeria/big/parque-ecologico-mundo-amazonico-basico-2.jpg",
+    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/02/68/74/0d/aromaticas-y-medicinales.jpg?w=600&h=400&s=1"
+  ],
+  "contacto": {
+    "telefono": "3222840748",
+    "whatsapp": "3222840748",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "Leticia",
+    "departamento": "Amazonas",
+    "direccion": "km 7, Leticia, Amazonas 910001",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.373654151227!2d-69.930791!3d-4.146705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f63e1b455625%3A0x5e7e23275c8b804!2sParque%20Mundo%20Amaz%C3%B3nico!5e0!3m2!1ses!2sco!4v1798111759955!5m2!1ses!2sco"
+  },
+  "horario": {
+    "Abrimos": "8:00 am",
+    "festivos": "8:00 am"
   }
-}
+},
 ];

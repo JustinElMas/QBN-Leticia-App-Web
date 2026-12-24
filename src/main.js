@@ -11,6 +11,7 @@ import { getRoute } from "./router/router.js";
 import { negocios } from "./data/negocios.js";
 import { promocionesOnline } from "./data/promocionesOnline.js";
 import { GlobalLoader } from "./components/GlobalLoader.js";
+import { initBusinessView } from "./templates/GeneralTemplate.js";
 
 const app = document.querySelector("#app");
 const todosLosProductos = promocionesOnline || [];
@@ -90,6 +91,8 @@ function render() {
 
     app.innerHTML = `${typeof Navbar === "function" ? Navbar() : ""}<main>${content}</main>${typeof Footer === "function" ? Footer() : ""}`;
 
+    if (window.lucide) window.lucide.createIcons();
+    
     resetScrollToTop();
 
     if (typeof initNavbar === "function") initNavbar();
@@ -101,6 +104,7 @@ function render() {
       initDirectorioEvents(categoriaParam);
     }
     if (path === "/descuentos") initDescuentosLogic(todosLosProductos);
+    if (path && path.startsWith("/negocio/")) initBusinessView();
   } catch (error) {
     console.error("🚨 ERROR CRÍTICO EN RENDER:", error);
     app.innerHTML = `<main class="py-20 text-center px-4"><h2 class="text-2xl text-red-600 font-bold">Error al cargar la página</h2></main>`;
