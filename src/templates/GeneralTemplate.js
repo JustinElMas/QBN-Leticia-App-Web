@@ -1,10 +1,25 @@
 import { icon, escapeHtml, whatsappUrl } from "../utils/helpers.js";
 
-const WHATSAPP_ICON = (cls = "h-7 w-7") => `
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="${cls}" aria-hidden="true">
-    <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.46 0 .08 5.38.08 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.2-1.62a11.95 11.95 0 0 0 5.86 1.5h.01c6.6 0 11.98-5.38 11.98-11.98 0-3.2-1.25-6.21-3.53-8.42ZM12.07 21.86h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.68.96.98-3.59-.24-.37a9.87 9.87 0 0 1-1.51-5.28c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.9 7.01c0 5.47-4.45 9.88-9.97 9.88Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
-  </svg>
-`;
+const STORAGE_KEY = "guardado";
+
+function getSavedLikes() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+
+function setSavedLikes(data) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+}
+
+function getBusinessKey(business) {
+  return String(business.id ?? business.slug ?? business.nombre)
+    .trim()
+    .toLowerCase();
+}
 
 export function GeneralTemplate(business) {
   return baseTemplate(business, "Sobre el negocio");
@@ -12,38 +27,49 @@ export function GeneralTemplate(business) {
 
 export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
   const safeName = escapeHtml(business.nombre);
+  const businessKey = escapeHtml(getBusinessKey(business));
   const waHref = whatsappUrl(business.contacto.whatsapp);
+
+  const savedLikes = getSavedLikes();
+  const entry = savedLikes[getBusinessKey(business)];
+  const isLiked = Boolean(entry?.liked);
+  const likeCount = Number(entry?.count) || 0;
 
   return `
     <section class="bg-slate-50">
       <div class="mx-auto max-w-6xl px-4 pb-28 pt-8 sm:px-6 lg:px-8">
         <a href="/directorio" data-link class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-slate-950">${icon("arrow-left", 16)} Volver al directorio</a>
         
-        <div class="mt-6 overflow-hidden rounded-[2rem] bg-slate-950 shadow-2xl">
-          <div class="relative h-72 sm:h-96">
-            <img
-              src="${business.portada}"
-              alt="${safeName}"
-              class="h-full w-full cursor-pointer object-cover opacity-80 transition hover:opacity-95"
-              data-lightbox-single="${business.portada}"
-              data-lightbox-alt="Portada de ${safeName}"
-            />
-            <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
-            <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10">
-              <div class="flex flex-col gap-5 sm:flex-row sm:items-end">
+<div class="mt-6 overflow-hidden rounded-[2rem] bg-slate-950 shadow-2xl">
+          <div class="relative">
+            <!-- Foto de portada -->
+            <div class="relative h-48 sm:h-80 lg:h-96">
+              <img
+                src="${business.portada}"
+                alt="${safeName}"
+                class="h-full w-full cursor-pointer object-cover opacity-90 transition hover:opacity-95 sm:opacity-80"
+                data-lightbox-single="${business.portada}"
+                data-lightbox-alt="Portada de ${safeName}"
+              />
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent sm:from-slate-950 sm:via-slate-950/25"></div>
+            </div>
+
+            <!-- Logo + Nombre + Datos (superpuesto y centrado en móvil, overlay en escritorio) -->
+            <div class="relative -mt-12 px-5 pb-5 sm:absolute sm:bottom-0 sm:left-0 sm:right-0 sm:mt-0 sm:p-8 lg:p-10">
+              <div class="flex flex-col items-center gap-3 text-center sm:flex-row sm:items-end sm:gap-5 sm:text-left">
                 <img
                   src="${business.logo}"
                   alt="Logo de ${safeName}"
-                  class="h-24 w-24 cursor-pointer rounded-3xl object-cover ring-4 ring-white/90 shadow-2xl transition hover:scale-105"
+                  class="h-24 w-24 shrink-0 cursor-pointer rounded-3xl object-cover shadow-2xl ring-4 ring-slate-950 transition hover:scale-105 sm:ring-white/90"
                   data-lightbox-single="${business.logo}"
                   data-lightbox-alt="Logo de ${safeName}"
                 />
                 <div class="min-w-0 flex-1">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <h1 class="text-3xl font-black text-white sm:text-5xl">${safeName}</h1>
+                  <div class="flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+                    <h1 class="text-2xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">${safeName}</h1>
                     ${business.verificado ? `<span class="inline-flex items-center gap-1 rounded-full bg-indigo-500 px-3 py-1 text-xs font-black text-white">${icon("badge-check", 14)} Verificado</span>` : ""}
                   </div>
-                  <div class="mt-2 flex flex-wrap items-center gap-3 text-sm text-slate-300">
+                  <div class="mt-2 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs text-slate-300 sm:justify-start sm:text-sm">
                     <span>${escapeHtml(business.categoria)}</span><span>·</span>
                     <span class="inline-flex items-center gap-1">${icon("star", 14, "fill-amber-400 text-amber-400")} ${business.rating}</span>
                     <span>·</span><span>${escapeHtml(business.ubicacion.ciudad)}</span>
@@ -53,14 +79,43 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
             </div>
           </div>
 
-          <div class="flex flex-wrap gap-3 border-t border-white/10 bg-slate-950 p-5 sm:px-10">
-            <a href="${waHref}" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-5 py-3 text-sm font-black text-white hover:bg-emerald-400">
-              ${WHATSAPP_ICON("h-[18px] w-[18px]")} WhatsApp
+          <!-- Botones de acción (cuadrícula 2x2 en móvil, fila en escritorio) -->
+          <div class="grid grid-cols-2 gap-2.5 border-t border-white/10 bg-slate-950 p-4 sm:flex sm:flex-wrap sm:items-center sm:gap-3 sm:p-5 sm:px-10">
+            <a href="${waHref}" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-3 text-sm font-black text-white transition hover:bg-[#20bd5a] active:scale-95 sm:px-5">
+              <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
             </a>
-            <a href="tel:${business.contacto.telefono}" class="inline-flex items-center gap-2 rounded-xl bg-white/10 px-5 py-3 text-sm font-black text-white hover:bg-white/15">${icon("phone", 17)} Llamar</a>
-            <button data-share="${safeName}" class="share-btn inline-flex items-center gap-2 rounded-xl border border-black bg-yellow-400 px-5 py-3 text-sm font-black text-black transition-all duration-200 hover:scale-105 hover:bg-yellow-500 active:scale-95">
-              ${icon("share-2", 17)} Pedir Domicilio
-            </button>
+
+            <a href="tel:${business.contacto.telefono}" class="inline-flex items-center justify-center gap-2 rounded-xl bg-white/10 px-4 py-3 text-sm font-black text-white transition hover:bg-white/15 active:scale-95 sm:px-5">
+              ${icon("phone", 17)} Llamar
+            </a>
+
+            <a href="${waHref}" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl border border-black bg-yellow-400 px-4 py-3 text-sm font-black text-black transition-all duration-200 hover:bg-yellow-500 active:scale-95 sm:px-5">
+              <i class="fa-solid fa-box text-[17px]"></i> Pedir Domicilio
+            </a>
+
+            <!-- Botón de corazón / Me encanta -->
+            <div class="relative inline-flex w-full sm:w-auto">
+              <button
+                id="business-like-btn"
+                type="button"
+                data-business-key="${businessKey}"
+                data-business-name="${safeName}"
+                aria-pressed="${isLiked}"
+                aria-label="Dar corazón a ${safeName}"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-black transition-all duration-200 hover:scale-105 active:scale-95 sm:w-auto ${
+                  isLiked
+                    ? "border-rose-500/60 bg-rose-500/20 text-rose-400"
+                    : "border-white/15 bg-white/10 text-white hover:bg-white/15"
+                }"
+              >
+                <i
+                  id="business-like-icon"
+                  class="${isLiked ? "fa-solid fa-heart text-rose-500" : "fa-regular fa-heart"} text-lg transition-colors"
+                ></i>
+                <span id="business-like-count">${likeCount}</span>
+              </button>
+              <div id="heart-burst-layer" class="pointer-events-none absolute inset-0 overflow-visible"></div>
+            </div>
           </div>
         </div>
 
@@ -157,9 +212,7 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
           aria-label="Ir arriba"
           class="pointer-events-none flex h-12 w-12 translate-y-4 items-center justify-center rounded-full bg-slate-900/90 text-white opacity-0 shadow-lg backdrop-blur-md transition-all duration-300 hover:scale-105 hover:bg-slate-950 active:scale-95"
         >
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
-            <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
-          </svg>
+          <i class="fa-solid fa-arrow-up text-lg"></i>
         </button>
 
         <a
@@ -169,7 +222,7 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
           aria-label="Escribir por WhatsApp"
           class="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl shadow-emerald-500/30 transition-all duration-300 hover:scale-110 hover:bg-[#20bd5a] active:scale-95"
         >
-          ${WHATSAPP_ICON("h-7 w-7")}
+          <i class="fa-brands fa-whatsapp text-3xl"></i>
         </a>
       </div>
 
@@ -181,7 +234,6 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
         aria-hidden="true"
         class="pointer-events-none fixed inset-0 z-50 flex flex-col select-none bg-slate-950/95 opacity-0 backdrop-blur-md transition-opacity duration-200"
       >
-        <!-- Barra superior -->
         <div class="flex items-center justify-between px-4 py-4 sm:px-6">
           <span id="lightbox-counter" class="rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-bold tracking-wide text-white backdrop-blur-sm">
             1 / 1
@@ -192,13 +244,10 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
             aria-label="Cerrar imagen"
             class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white backdrop-blur-sm transition hover:bg-white/20 active:scale-95"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
-              <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
-            </svg>
+            <i class="fa-solid fa-xmark text-xl"></i>
           </button>
         </div>
 
-        <!-- Área central (tocar fuera de la imagen cierra el popup) -->
         <div
           id="lightbox-backdrop"
           class="relative flex flex-1 items-center justify-center overflow-hidden px-3 pb-4 sm:px-14"
@@ -209,9 +258,7 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
             aria-label="Imagen anterior"
             class="absolute left-3 z-10 hidden h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-md transition hover:bg-white/25 active:scale-95 sm:flex"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6" aria-hidden="true">
-              <path d="m15 18-6-6 6-6"/>
-            </svg>
+            <i class="fa-solid fa-chevron-left text-lg"></i>
           </button>
 
           <img
@@ -228,13 +275,10 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
             aria-label="Siguiente imagen"
             class="absolute right-3 z-10 hidden h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-md transition hover:bg-white/25 active:scale-95 sm:flex"
           >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6" aria-hidden="true">
-              <path d="m9 18 6-6-6-6"/>
-            </svg>
+            <i class="fa-solid fa-chevron-right text-lg"></i>
           </button>
         </div>
 
-        <!-- Indicadores inferiores tipo app -->
         <div class="flex flex-col items-center gap-2 pb-6 pt-1">
           <div id="lightbox-dots" class="flex items-center justify-center gap-1.5"></div>
           <p id="lightbox-hint" class="text-[11px] font-medium text-white/50 sm:hidden">
@@ -245,6 +289,101 @@ export function baseTemplate(business, aboutTitle = "Sobre nosotros") {
     </section>`;
 }
 
+function injectHeartStyles() {
+  if (document.getElementById("heart-burst-styles")) return;
+  const style = document.createElement("style");
+  style.id = "heart-burst-styles";
+  style.textContent = `
+    @keyframes heartPop {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.45); }
+      65% { transform: scale(0.9); }
+      100% { transform: scale(1); }
+    }
+    @keyframes heartParticle {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.6);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(1.2);
+      }
+    }
+    @keyframes heartBadgeFloat {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(0.8);
+      }
+      20% {
+        opacity: 1;
+        transform: translate(-50%, -14px) scale(1.05);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -44px) scale(0.95);
+      }
+    }
+    .animate-heart-pop {
+      animation: heartPop 420ms cubic-bezier(0.17, 0.89, 0.32, 1.49);
+    }
+  `;
+  document.head.appendChild(style);
+}
+
+function triggerHeartEffect(burstLayer, likeIcon, addedCount) {
+  // Reinicia el rebote del icono
+  likeIcon.classList.remove("animate-heart-pop");
+  void likeIcon.offsetWidth;
+  likeIcon.classList.add("animate-heart-pop");
+
+  // Explosión de 8 corazoncitos flotantes
+  const colors = ["#f43f5e", "#fb7185", "#e11d48", "#fda4af", "#ff2d55"];
+  for (let i = 0; i < 8; i++) {
+    const particle = document.createElement("i");
+    particle.className = "fa-solid fa-heart";
+    const angle = (Math.PI * 2 * i) / 8 + (Math.random() - 0.5) * 0.4;
+    const distance = 28 + Math.random() * 24;
+    const tx = Math.cos(angle) * distance;
+    const ty = Math.sin(angle) * distance - 14;
+
+    particle.style.cssText = `
+      position: absolute;
+      left: 28%;
+      top: 50%;
+      font-size: ${10 + Math.random() * 7}px;
+      color: ${colors[i % colors.length]};
+      --tx: ${tx}px;
+      --ty: ${ty}px;
+      animation: heartParticle 680ms ease-out forwards;
+      pointer-events: none;
+    `;
+    burstLayer.appendChild(particle);
+    setTimeout(() => particle.remove(), 700);
+  }
+
+  // Etiqueta flotante "+número"
+  const badge = document.createElement("span");
+  badge.textContent = `+${addedCount} ❤`;
+  badge.style.cssText = `
+    position: absolute;
+    left: 50%;
+    top: -6px;
+    white-space: nowrap;
+    border-radius: 9999px;
+    background: #f43f5e;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 2px 8px;
+    box-shadow: 0 4px 12px rgba(244, 63, 94, 0.45);
+    animation: heartBadgeFloat 950ms ease-out forwards;
+    pointer-events: none;
+  `;
+  burstLayer.appendChild(badge);
+  setTimeout(() => badge.remove(), 980);
+}
+
 let activeCleanup = null;
 
 /**
@@ -252,11 +391,67 @@ let activeCleanup = null;
  */
 export function initBusinessView() {
   if (activeCleanup) activeCleanup();
+  injectHeartStyles();
 
   const controller = new AbortController();
   const { signal } = controller;
 
-  // 1. Botón "Ir arriba"
+  // 1. Botón de corazón ("Me encanta") + localStorage "guardado"
+  const likeBtn = document.getElementById("business-like-btn");
+  const likeIcon = document.getElementById("business-like-icon");
+  const likeCountEl = document.getElementById("business-like-count");
+  const burstLayer = document.getElementById("heart-burst-layer");
+
+  if (likeBtn && likeIcon && likeCountEl && burstLayer) {
+    likeBtn.addEventListener(
+      "click",
+      () => {
+        const key = likeBtn.dataset.businessKey;
+        const name = likeBtn.dataset.businessName;
+        const saved = getSavedLikes();
+        const current = saved[key] || { liked: false, count: 0, added: 0, name };
+
+        if (!current.liked) {
+          const randomHearts = Math.floor(Math.random() * 100) + 1; // 1 a 100
+          current.liked = true;
+          current.added = randomHearts;
+          current.count = (Number(current.count) || 0) + randomHearts;
+          current.name = name;
+          current.updatedAt = Date.now();
+
+          saved[key] = current;
+          setSavedLikes(saved);
+
+          likeBtn.setAttribute("aria-pressed", "true");
+          likeBtn.classList.remove("border-white/15", "bg-white/10", "text-white", "hover:bg-white/15");
+          likeBtn.classList.add("border-rose-500/60", "bg-rose-500/20", "text-rose-400");
+          likeIcon.className = "fa-solid fa-heart text-rose-500 text-lg transition-colors";
+          likeCountEl.textContent = current.count;
+
+          triggerHeartEffect(burstLayer, likeIcon, randomHearts);
+        } else {
+          // Si vuelve a tocar, quita el corazón y resta lo que sumó
+          const subtract = Number(current.added) || 0;
+          current.liked = false;
+          current.count = Math.max(0, (Number(current.count) || 0) - subtract);
+          current.added = 0;
+          current.updatedAt = Date.now();
+
+          saved[key] = current;
+          setSavedLikes(saved);
+
+          likeBtn.setAttribute("aria-pressed", "false");
+          likeBtn.classList.add("border-white/15", "bg-white/10", "text-white", "hover:bg-white/15");
+          likeBtn.classList.remove("border-rose-500/60", "bg-rose-500/20", "text-rose-400");
+          likeIcon.className = "fa-regular fa-heart text-lg transition-colors";
+          likeCountEl.textContent = current.count;
+        }
+      },
+      { signal }
+    );
+  }
+
+  // 2. Botón flotante "Ir arriba"
   const scrollBtn = document.getElementById("scroll-to-top-btn");
   if (scrollBtn) {
     const toggleScrollBtn = () => {
@@ -278,7 +473,7 @@ export function initBusinessView() {
     );
   }
 
-  // 2. Popup / Lightbox de imágenes con swipe
+  // 3. Popup / Lightbox de imágenes con swipe móvil
   const lightbox = document.getElementById("image-lightbox");
   const backdrop = document.getElementById("lightbox-backdrop");
   const lightboxImg = document.getElementById("lightbox-img");

@@ -44,7 +44,12 @@ function initApp() {
 function renderWithLoader() {
   const loader = GlobalLoader();
   document.body.appendChild(loader);
-  resetScrollToTop();
+
+  const route = getRoute() || {};
+  const isDirWithCategoria =
+    route.path === "/directorio" && Boolean(route.params?.get("categoria"));
+
+  if (!isDirWithCategoria) resetScrollToTop();
 
   setTimeout(() => {
     try {
@@ -55,9 +60,9 @@ function renderWithLoader() {
       if (loader && typeof loader.hide === "function") {
         loader.hide();
       }
-      // Espera a que termine el fade-out de 500ms del loader para fijar el scroll arriba
+      // Espera a que termine el fade-out de 500ms del loader solo si no vamos directo a una categoría
       setTimeout(() => {
-        resetScrollToTop();
+        if (!isDirWithCategoria) resetScrollToTop();
       }, 520);
     }
   }, 2000);
@@ -92,8 +97,10 @@ function render() {
     app.innerHTML = `${typeof Navbar === "function" ? Navbar() : ""}<main>${content}</main>${typeof Footer === "function" ? Footer() : ""}`;
 
     if (window.lucide) window.lucide.createIcons();
-    
-    resetScrollToTop();
+
+    if (!(path === "/directorio" && categoriaParam)) {
+      resetScrollToTop();
+    }
 
     if (typeof initNavbar === "function") initNavbar();
     bindEvents();
@@ -113,7 +120,15 @@ function render() {
 
 function navigate(url) {
   history.pushState({}, "", url);
-  resetScrollToTop();
+
+  const parsedUrl = new URL(url, window.location.origin);
+  const isDirWithCategoria =
+    parsedUrl.pathname === "/directorio" && parsedUrl.searchParams.has("categoria");
+
+  if (!isDirWithCategoria) {
+    resetScrollToTop();
+  }
+
   renderWithLoader();
 }
 
