@@ -6,6 +6,12 @@ const LOADING_MESSAGES = [
   "Navidad en familia es lo mejor",
   "Anton tiru riru riru Anton tiro riru ra",
   "Nuestra primera Navidad Juntos",
+  "A la nanita Na Na Nanita Ea",
+  "Feliz Navidad. :D Sonríe te lo desea QBN :D",
+  "Que tu bolsillo disfrute la Navidad, el resto QBN :D",
+  "Feliz Navidad Para Todos",
+  ":D De Leticia Pa la Triple Frontera",
+  "Sabores de la región y mucho más"
 ];
 
 const STORAGE_KEY = "qbn_loader_msg_index_v2";
