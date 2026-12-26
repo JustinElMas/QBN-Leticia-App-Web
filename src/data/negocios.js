@@ -1,202 +1,287 @@
 export const negocios = [
   {
-    id: 1,
-    slug: "ch-repuestos",
-    nombre: "CH Repuestos",
-    categoria: "Repuestos Para Motos",
-    categoriaId: "repuestos",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 4.8,
-    logo: "/media/negocios_media/HC_Repuestos/CH_Repuestos.jpeg",
-    portada: "/media/negocios_media/HC_Repuestos/CH_Productos.jpeg",
-    descripcion: "Venta de repuestos, lubricantes, aceites y llantas de alta calidad para motocicletas en Leticia.",
-    servicios: ["Repuestos Para Motos", "Aceite para motos", "Llantas Para Motos"],
-    productos: [
-      { name: "Repuestos Para Motos", price: "Disponible", image: "/media/negocios_media/HC_Repuestos/CH_Productos.jpeg", hasDelivery: true },
-      { name: "Aceite para motos", price: "Disponible", image: "https://mir-s3-cdn-cf.behance.net/project_modules/1400/fd1b7555325745.56097b47146b1.jpg", hasDelivery: true },
-      { name: "Llantas Para Motos", price: "Disponible", image: "/media/negocios_media/HC_Repuestos/Llantas.jpeg", hasDelivery: true }
+    "id": 1,
+    "slug": "ch-repuestos",
+    "nombre": "CH Repuestos",
+    "categoria": "Repuestos Para Motos",
+    "categoriaId": "repuestos",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 4.8,
+    "logo": "/media/negocios_media/HC_Repuestos/CH_Repuestos.jpeg",
+    "portada": "/media/negocios_media/HC_Repuestos/CH_Productos.jpeg",
+    "descripcion": "Venta de repuestos, lubricantes, aceites y llantas de alta calidad para motocicletas en Leticia.",
+    "servicios": [
+      "Repuestos Para Motos",
+      "Aceite para motos",
+      "Llantas Para Motos"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Repuestos Para Motos",
+        "price": "Disponible",
+        "image": "/media/negocios_media/HC_Repuestos/CH_Productos.jpeg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Aceite para motos",
+        "price": "Disponible",
+        "image": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/fd1b7555325745.56097b47146b1.jpg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Llantas Para Motos",
+        "price": "Disponible",
+        "image": "/media/negocios_media/HC_Repuestos/Llantas.jpeg",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "/media/negocios_media/HC_Repuestos/CH_Repuestos.jpeg",
       "/media/negocios_media/HC_Repuestos/CH_Productos.jpeg",
       "/media/negocios_media/HC_Repuestos/Llantas.jpeg"
     ],
-    contacto: {
-      telefono: "315 343 6808",
-      whatsapp: "573153436808",
-      email: "chrepuestos98@gmail.com"
+    "contacto": {
+      "telefono": "315 343 6808",
+      "whatsapp": "573153436808",
+      "email": "chrepuestos98@gmail.com"
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Calle 9 - 08, Barrio Centro Diagonal Migracion Leticia, Amazonas",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.8595763530242!2d-69.94169431685548!3d-4.214219275865953!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sco!4v1786910772148!5m2!1ses!2sco"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Calle 9 - 08, Barrio Centro Diagonal Migracion Leticia, Amazonas",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.8595763530242!2d-69.94169431685548!3d-4.214219275865953!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sco!4v1786910772148!5m2!1ses!2sco"
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 7:30 am - 12:00 am | 2:00 pm - 6:15 pm",
-      festivos: "Domingos y festivos: 8:30 am - 12:00 am"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 7:30 am - 12:00 am | 2:00 pm - 6:15 pm",
+      "festivos": "Domingos y festivos: 8:30 am - 12:00 am"
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 2,
-    slug: "barberia-stylers",
-    nombre: "Barbería Stylers",
-    categoria: "Belleza y Cuidado",
-    categoriaId: "belleza",
-    template: "profesional",
-    verificado: true,
-    destacado: false,
-    rating: 4.7,
-    logo: "https://www.meridachevere.com/wp-content/uploads/2014/05/13-Juancho%C2%B4s-Barberia.png",
-    portada: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=80",
-    descripcion: "Cortes clásicos y modernos, perfilado de barba y productos especializados para el cuidado masculino.",
-    servicios: ["Corte Clásico", "Arreglo de Barba", "Productos para Barba"],
-    productos: [
-      { name: "Corte Clásico", price: "$20.000", image: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: false },
-      { name: "Arreglo de Barba", price: "$15.000", image: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: false },
-      { name: "Productos para Barba (Cera)", price: "$35.000", image: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: true }
+    "id": 2,
+    "slug": "barberia-stylers",
+    "nombre": "Barbería Stylers",
+    "categoria": "Belleza y Cuidado",
+    "categoriaId": "belleza",
+    "template": "profesional",
+    "verificado": true,
+    "destacado": false,
+    "rating": 4.7,
+    "logo": "https://www.meridachevere.com/wp-content/uploads/2014/05/13-Juancho%C2%B4s-Barberia.png",
+    "portada": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=80",
+    "descripcion": "Cortes clásicos y modernos, perfilado de barba y productos especializados para el cuidado masculino.",
+    "servicios": [
+      "Corte Clásico",
+      "Arreglo de Barba",
+      "Productos para Barba"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Corte Clásico",
+        "price": "$20.000",
+        "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60",
+        "hasDelivery": false
+      },
+      {
+        "name": "Arreglo de Barba",
+        "price": "$15.000",
+        "image": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60",
+        "hasDelivery": false
+      },
+      {
+        "name": "Productos para Barba (Cera)",
+        "price": "$35.000",
+        "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80",
       "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80"
     ],
-    contacto: {
-      telefono: "3109876543",
-      whatsapp: "573109876543",
-      email: ""
+    "contacto": {
+      "telefono": "3109876543",
+      "whatsapp": "573109876543",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Barrio Centro, Leticia",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Barrio Centro, Leticia",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 9:00 AM - 7:00 PM",
-      festivos: "Cerrado"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 9:00 AM - 7:00 PM",
+      "festivos": "Cerrado"
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 3,
-    slug: "pave-express-zolly-y-leo",
-    nombre: "Pavé Express Zolly y Leo",
-    categoria: "Postres",
-    categoriaId: "postres",
-    template: "restaurante",
-    verificado: true,
-    destacado: false,
-    rating: 4.9,
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9w3mLgGH_RB6ZeCPDPatSK6D1vccxwE8fj2WqrekOzpwWYCilK49tnJrm&s=10",
-    portada: "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=1400&q=80",
-    descripcion: "Helados artesanales con frutas exóticas de la selva, copas especiales de copoazú y postres únicos.",
-    servicios: ["Copa Copoazú", "Litro de Helado Artesanal"],
-    productos: [
-      { name: "Copa Copoazú", price: "$18.000", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp9T085F5ckXGBVLh-_8F1Y_nLzRR64x4enQ&s", hasDelivery: true },
-      { name: "Litro de Helado Artesanal", price: "$30.000", image: "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: true }
+    "id": 3,
+    "slug": "pave-express-zolly-y-leo",
+    "nombre": "Pavé Express Z&L",
+    "categoria": "Postres",
+    "categoriaId": "postres",
+    "template": "restaurante",
+    "verificado": true,
+    "destacado": false,
+    "rating": 4.9,
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9w3mLgGH_RB6ZeCPDPatSK6D1vccxwE8fj2WqrekOzpwWYCilK49tnJrm&s=10",
+    "portada": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=1400&q=80",
+    "descripcion": "Helados artesanales con frutas exóticas de la selva, copas especiales de copoazú y postres únicos.",
+    "servicios": [
+      "Copa Copoazú",
+      "Litro de Helado Artesanal"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Copa Copoazú",
+        "price": "$18.000",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp9T085F5ckXGBVLh-_8F1Y_nLzRR64x4enQ&s",
+        "hasDelivery": true
+      },
+      {
+        "name": "Litro de Helado Artesanal",
+        "price": "$30.000",
+        "image": "https://cdn-icons-png.flaticon.com/512/1054/1054859.png",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=80"
     ],
-    contacto: {
-      telefono: "3204567890",
-      whatsapp: "573204567890",
-      email: ""
+    "contacto": {
+      "telefono": "3204567890",
+      "whatsapp": "573204567890",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Lunes a domingo: 12:00 PM - 9:00 PM"
+    "horario": {
+      "Abrimos": "Lunes a domingo: 12:00 PM - 9:00 PM",
+      "festivos": ""
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 4,
-    slug: "tienda-la-esquina",
-    nombre: "Tienda La Esquina",
-    categoria: "Tiendas",
-    categoriaId: "tiendas",
-    template: "general",
-    verificado: false,
-    destacado: false,
-    rating: 4.5,
-    logo: "https://abarrotero.com/wp-content/uploads/2020/07/tienditas_cerrar_abarrotero.png",
-    portada: "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=80",
-    descripcion: "Víveres, abarrotes y artículos esenciales del hogar con entrega rápida.",
-    servicios: ["Víveres", "Abarrotes", "Lácteos", "Domicilios"],
-    productos: [
-      { name: "Azucar Kilo", price: "$5.000", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6fbz2Q9SlUllBxMllLcACPgcZeDG7iXiWuUs_5MKHi4FxLBTi-KNtyGbT&s=10", hasDelivery: true },
-      { name: "Litro de Leche", price: "$10.000", image: "https://supermu.com/cdn/shop/products/supermercados_la_vaquita_supervaquita_leche_alqueria_1_litro_ligth_und_leches_800x.jpg?v=1747901990", hasDelivery: true }
+    "id": 4,
+    "slug": "tienda-la-esquina",
+    "nombre": "Tienda La Esquina",
+    "categoria": "Tiendas",
+    "categoriaId": "tiendas",
+    "template": "general",
+    "verificado": false,
+    "destacado": false,
+    "rating": 4.5,
+    "logo": "https://abarrotero.com/wp-content/uploads/2020/07/tienditas_cerrar_abarrotero.png",
+    "portada": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=80",
+    "descripcion": "Víveres, abarrotes y artículos esenciales del hogar con entrega rápida.",
+    "servicios": [
+      "Víveres",
+      "Abarrotes",
+      "Lácteos",
+      "Domicilios"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Azucar Kilo",
+        "price": "$5.000",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6fbz2Q9SlUllBxMllLcACPgcZeDG7iXiWuUs_5MKHi4FxLBTi-KNtyGbT&s=10",
+        "hasDelivery": true
+      },
+      {
+        "name": "Litro de Leche",
+        "price": "$10.000",
+        "image": "https://supermu.com/cdn/shop/products/supermercados_la_vaquita_supervaquita_leche_alqueria_1_litro_ligth_und_leches_800x.jpg?v=1747901990",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=900&q=80"
     ],
-    contacto: {
-      telefono: "3204567890",
-      whatsapp: "573204567890",
-      email: ""
+    "contacto": {
+      "telefono": "3204567890",
+      "whatsapp": "573204567890",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Lunes a domingo: 6:00 AM - 9:00 PM"
+    "horario": {
+      "Abrimos": "Lunes a domingo: 6:00 AM - 9:00 PM",
+      "festivos": ""
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 5,
-    slug: "selva-tic",
-    nombre: "Selva TIC",
-    categoria: "Tecnología",
-    categoriaId: "tecnologia",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 4.9,
-    logo: "/media/selva_tic.jpeg",
-    portada: "https://img.magnific.com/vector-premium/ilustracion-icono-dibujos-animados-sitio-web-tienda-online-concepto-icono-tecnologia-empresarial-aislado-estilo-dibujos-animados-plana_138676-2135.jpg",
-    descripcion: "Soluciones digitales para empresas, emprendimientos y personas. Impresiones, fotocopias, diseño web, automatizaciones y capacitaciones.",
-    servicios: ["Fotocopias", "Impresiones", "Diseño web", "Diseño gráfico", "Automatización", "Capacitaciones"],
-    productos: [
-      { name: "Fotocopia", price: "$100", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwfDKig7fTDtVa4rBe_jIgoIcWxIwfpPIfNUwi8feY7qKP_aJsRyH1RHSM&s=10", hasDelivery: true },
-      { name: "Impresiones", price: "$500", image: "https://imgv2-2-f.scribdassets.com/img/document/785766516/original/f295a9824d/1?v=1", hasDelivery: true }
+    "id": 5,
+    "slug": "selva-tic",
+    "nombre": "Selva TIC",
+    "categoria": "Tecnología",
+    "categoriaId": "tecnologia",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 4.9,
+    "logo": "/media/selva_tic.jpeg",
+    "portada": "https://img.magnific.com/vector-premium/ilustracion-icono-dibujos-animados-sitio-web-tienda-online-concepto-icono-tecnologia-empresarial-aislado-estilo-dibujos-animados-plana_138676-2135.jpg",
+    "descripcion": "Soluciones digitales para empresas, emprendimientos y personas. Impresiones, fotocopias, diseño web, automatizaciones y capacitaciones.",
+    "servicios": [
+      "Fotocopias",
+      "Impresiones",
+      "Diseño web",
+      "Diseño gráfico",
+      "Automatización",
+      "Capacitaciones"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Fotocopia",
+        "price": "$100",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwfDKig7fTDtVa4rBe_jIgoIcWxIwfpPIfNUwi8feY7qKP_aJsRyH1RHSM&s=10",
+        "hasDelivery": true
+      },
+      {
+        "name": "Impresiones",
+        "price": "$500",
+        "image": "https://imgv2-2-f.scribdassets.com/img/document/785766516/original/f295a9824d/1?v=1",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_A87LuQ5gMsATVVaOxNHeaReeFcClFl31KKGKkiRxvtrs8V6SdG8r5CN-&s=10",
       "/media/selva_tic.jpeg",
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLx6QChrUhchX2bUfPajFFmtAag583ER2C7YsfYULKNK3lMMEHQU_ZZlb&s=10",
@@ -204,229 +289,325 @@ export const negocios = [
       "https://store-cdn.venndelo.com/shared/image-recargas-electronicas-37173-i88243-s200x200-f1.jpg",
       "https://i.pinimg.com/564x/0f/ce/37/0fce37256b631ad8193375dc21065bb1.jpg"
     ],
-    contacto: {
-      telefono: "313 8958098",
-      whatsapp: "573138958098",
-      email: "selvatic72@gmail.com"
+    "contacto": {
+      "telefono": "313 8958098",
+      "whatsapp": "573138958098",
+      "email": "selvatic72@gmail.com"
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Centro, Leticia",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Centro, Leticia",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 8:00 AM - 6:00 PM",
-      festivos: "Cerrado"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 8:00 AM - 6:00 PM",
+      "festivos": "Cerrado"
     },
-    redes: {
-      instagram: "#",
-      facebook: "#",
-      tiktok: "#",
-      youtube: "",
-      website: ""
+    "redes": {
+      "instagram": "#",
+      "facebook": "#",
+      "tiktok": "#",
+      "youtube": "",
+      "website": ""
     }
   },
   {
-    id: 6,
-    slug: "pizzeria-raul",
-    nombre: "Pizzeria Raul",
-    categoria: "Pizzerias y Restaurantes",
-    categoriaId: "restaurantes",
-    template: "restaurante",
-    verificado: true,
-    destacado: false,
-    rating: 4.6,
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Ir3jFjkzBq4Ia895DPR_LSVTinDyZUd2Pz_kHp5xiHtfUtwBDcZp3Wot&s=10",
-    portada: "https://res.cloudinary.com/ff1icofb/image/upload/f_auto/q_auto/portada.jpg",
-    descripcion: "Pizzas recién horneadas artesanales en presentaciones personales y familiares con servicio a domicilio.",
-    servicios: ["Pizzas Personales", "Pizzas Familiares", "Domicilios"],
-    productos: [
-      { name: "Personal", price: "$10.000", image: "https://panpaya.com.co/storage/products/4/06295f62885c4107a71b0111d4575290.jpg", hasDelivery: true },
-      { name: "Familiar", price: "$35.000", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqrApGC6fFKlOB1oEnIKBCSP4xOBts-hh5Plu85RV4NGsZV-xZ2Ap6W8A&s=10", hasDelivery: true }
+    "id": 6,
+    "slug": "pizzeria-raul",
+    "nombre": "Pizzeria Raul",
+    "categoria": "Pizzerias y Restaurantes",
+    "categoriaId": "restaurantes",
+    "template": "restaurante",
+    "verificado": true,
+    "destacado": false,
+    "rating": 4.6,
+    "logo": "https://img.magnific.com/vector-gratis/pizza-rebanada-derretida-flotante-vector-dibujos-animados-icono-ilustracion-icono-objeto-comida-vector-plano-aislado_138676-10422.jpg?semt=ais_hybrid&w=740&q=80",
+    "portada": "https://res.cloudinary.com/ff1icofb/image/upload/f_auto/q_auto/portada.jpg",
+    "descripcion": "Pizzas recién horneadas artesanales en presentaciones personales y familiares con servicio a domicilio.",
+    "servicios": [
+      "Pizzas Personales",
+      "Pizzas Familiares",
+      "Domicilios"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Personal",
+        "price": "$10.000",
+        "image": "https://panpaya.com.co/storage/products/4/06295f62885c4107a71b0111d4575290.jpg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Familiar",
+        "price": "$35.000",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqrApGC6fFKlOB1oEnIKBCSP4xOBts-hh5Plu85RV4NGsZV-xZ2Ap6W8A&s=10",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80"
     ],
-    contacto: {
-      telefono: "3229747685",
-      whatsapp: "573229747685",
-      email: ""
+    "contacto": {
+      "telefono": "3229747685",
+      "whatsapp": "573229747685",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Lunes a domingo: 5:00 PM - 11:00 PM"
+    "horario": {
+      "Abrimos": "Lunes a domingo: 5:00 PM - 11:00 PM",
+      "festivos": ""
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 7,
-    slug: "pinateria-manantial-de-colores",
-    nombre: "Piñatería Manantial De Colores",
-    categoria: "Detalles y Piñatería",
-    categoriaId: "detalles",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 4.8,
-    logo: "/media/negocios_media/manantial/logo.jpg",
-    portada: "/media/negocios_media/manantial/banner-1.jpg",
-    descripcion: "Especialistas en decoraciones de cumpleaños, arreglos con globos y detalles personalizados para toda ocasión especial.",
-    servicios: ["Decoraciones Cumpleaños", "Detalles para toda ocasión", "Arreglo de Globos"],
-    productos: [
-      { name: "Decoraciones Cumpleaños", price: "A convenir", image: "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8Pdj3KgfIhYyKARJMeq4cqsX5FdH5_LKp8pt7aNEoPt1X2WoTCSY5qhvL8A415HaQ8O2amYadIAVfrF_9-MhR-MtYQRttLG8BAujXfmtUIL18wKavdalQJ6b-RsV1QbVf2BWvGLIHfGVu=s1360-w1360-h1020-rw", hasDelivery: true },
-      { name: "Detalles para toda ocasión", price: "A Convenir", image: "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXx0geny05m-y7ZBC9WZmZAgbp5BKqKpgTlntO5jar_ddjVbgtzWAD0Jv3VS0r9FU10zESpNs495kBYZ9QHSQi797U2Y2mvGSP5CbCwzSKE_CDYa7JSqpWZPDc7Cir5c58_fjonPKJS68=s1360-w1360-h1020-rw", hasDelivery: true },
-      { name: "Arreglo de Globos", price: "A Convenir", image: "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDbUQGn37DzU23Ajyy4dRn1zxzZXHvgau9lClejrEMOVMXXspIGtLZO8wYFJQShAN-IQewvVFBmMjTflTHYy4WA4MxiFSkp-L2bICnpNeQpEYJnJiO4L0T1ia4F0-VHS1kwGRAJVQBZpzP=s1360-w1360-h1020-rw", hasDelivery: true }
+    "id": 7,
+    "slug": "pinateria-manantial-de-colores",
+    "nombre": "Piñatería Manantial De Colores",
+    "categoria": "Detalles y Piñatería",
+    "categoriaId": "detalles",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 4.8,
+    "logo": "/media/negocios_media/manantial/logo.jpg",
+    "portada": "/media/negocios_media/manantial/banner-1.jpg",
+    "descripcion": "Especialistas en decoraciones de cumpleaños, arreglos con globos y detalles personalizados para toda ocasión especial.",
+    "servicios": [
+      "Decoraciones Cumpleaños",
+      "Detalles para toda ocasión",
+      "Arreglo de Globos"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Decoraciones Cumpleaños",
+        "price": "A convenir",
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8Pdj3KgfIhYyKARJMeq4cqsX5FdH5_LKp8pt7aNEoPt1X2WoTCSY5qhvL8A415HaQ8O2amYadIAVfrF_9-MhR-MtYQRttLG8BAujXfmtUIL18wKavdalQJ6b-RsV1QbVf2BWvGLIHfGVu=s1360-w1360-h1020-rw",
+        "hasDelivery": true
+      },
+      {
+        "name": "Detalles para toda ocasión",
+        "price": "A Convenir",
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXx0geny05m-y7ZBC9WZmZAgbp5BKqKpgTlntO5jar_ddjVbgtzWAD0Jv3VS0r9FU10zESpNs495kBYZ9QHSQi797U2Y2mvGSP5CbCwzSKE_CDYa7JSqpWZPDc7Cir5c58_fjonPKJS68=s1360-w1360-h1020-rw",
+        "hasDelivery": true
+      },
+      {
+        "name": "Arreglo de Globos",
+        "price": "A Convenir",
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDbUQGn37DzU23Ajyy4dRn1zxzZXHvgau9lClejrEMOVMXXspIGtLZO8wYFJQShAN-IQewvVFBmMjTflTHYy4WA4MxiFSkp-L2bICnpNeQpEYJnJiO4L0T1ia4F0-VHS1kwGRAJVQBZpzP=s1360-w1360-h1020-rw",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2Ln8LB-ddwr5qw8PNB8QSuTw23MlzZWv7IkLsIVOqw&s=10",
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIB6hIjY_DEEE1PD0dJaLTCeVJ04I58h99fw9r0YtbVw&s=10",
       "/media/negocios_media/manantial/event-1.jpg",
       "/media/negocios_media/manantial/event-2.jpg"
     ],
-    contacto: {
-      telefono: "321 9672281",
-      whatsapp: "573219672281",
-      email: ""
+    "contacto": {
+      "telefono": "321 9672281",
+      "whatsapp": "573219672281",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68794782010258!2d-69.94022235323878!3d-4.21886119733542!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788832858395!5m2!1ses-419!2sco"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68794782010258!2d-69.94022235323878!3d-4.21886119733542!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788832858395!5m2!1ses-419!2sco"
     },
-    horario: {
-      Abrimos: "De Domingo a Domingo de 7 am a 7 pm"
+    "horario": {
+      "Abrimos": "De Domingo a Domingo de 7 am a 7 pm",
+      "festivos": ""
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "https://www.tiktok.com/@manantialdecolores2319?_r=1&_t=ZS-98TuQfWvu6f",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "https://www.tiktok.com/@manantialdecolores2319?_r=1&_t=ZS-98TuQfWvu6f",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 8,
-    slug: "hospedaje-mirador-grecia",
-    nombre: "Hospedaje Mirador Grecia",
-    categoria: "Hoteles",
-    categoriaId: "hoteles",
-    template: "general",
-    verificado: true,
-    destacado: false,
-    rating: 4.7,
-    logo: "/media/negocios_media/hmg-2025.jpg",
-    portada: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkepSgjL-MPvPELoeKmUA4EitOgNU19F7Of0SfjznpRLSomr_QW42mbrk&s=10",
-    descripcion: "Habitaciones cómodas, tranquilas y confortables con vista panorámica desde el mirador.",
-    servicios: ["Habitaciones Cómodas", "Servicios de Hospedaje", "Mirador"],
-    productos: [
-      { name: "Habitaciones Cómodas", price: "Disponible", image: "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxHQsOzlq5azKiTWThLNv0IDPMSiEOvLxluDx4IkMTXX-wieDQ68fFWyFwBKy3UCf6soVdodv1_FXtqJwzbXdbWfSl8_6b_TaeA58E0Q5vHHAzT40_ZBhVyXRq1S0XWHQZ8Bcf=w574-h384-n-k-rw-no-v1", hasDelivery: true },
-      { name: "Servicios de Hospedaje", price: "Disponible", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYvBCu3aioHxXkILLEIquuUz76FxGcUh2zLL-kTlBufzxG2Lv_fvJIIq7&s=10", hasDelivery: true },
-      { name: "Mirador", price: "Incluido en reserva", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVvPXPrwILl6xETLj55tw6dYhahFmc1llT7VgcHLdweg&s", hasDelivery: true }
+    "id": 8,
+    "slug": "hospedaje-mirador-grecia",
+    "nombre": "Hospedaje Mirador Grecia",
+    "categoria": "Hoteles",
+    "categoriaId": "hoteles",
+    "template": "general",
+    "verificado": true,
+    "destacado": false,
+    "rating": 4.7,
+    "logo": "/media/negocios_media/hmg-2025.jpg",
+    "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkepSgjL-MPvPELoeKmUA4EitOgNU19F7Of0SfjznpRLSomr_QW42mbrk&s=10",
+    "descripcion": "Habitaciones cómodas, tranquilas y confortables con vista panorámica desde el mirador.",
+    "servicios": [
+      "Habitaciones Cómodas",
+      "Servicios de Hospedaje",
+      "Mirador"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Habitaciones Cómodas",
+        "price": "Disponible",
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxHQsOzlq5azKiTWThLNv0IDPMSiEOvLxluDx4IkMTXX-wieDQ68fFWyFwBKy3UCf6soVdodv1_FXtqJwzbXdbWfSl8_6b_TaeA58E0Q5vHHAzT40_ZBhVyXRq1S0XWHQZ8Bcf=w574-h384-n-k-rw-no-v1",
+        "hasDelivery": true
+      },
+      {
+        "name": "Servicios de Hospedaje",
+        "price": "Disponible",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYvBCu3aioHxXkILLEIquuUz76FxGcUh2zLL-kTlBufzxG2Lv_fvJIIq7&s=10",
+        "hasDelivery": true
+      },
+      {
+        "name": "Mirador",
+        "price": "Incluido en reserva",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVvPXPrwILl6xETLj55tw6dYhahFmc1llT7VgcHLdweg&s",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "/media/negocios_media/hmg-2025.jpg"
     ],
-    contacto: {
-      telefono: "312 401 7377",
-      whatsapp: "573124017377",
-      email: ""
+    "contacto": {
+      "telefono": "312 401 7377",
+      "whatsapp": "573124017377",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Atención 24 horas"
+    "horario": {
+      "Abrimos": "Atención 24 horas",
+      "festivos": ""
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 9,
-    slug: "casa-de-fe-cruzada-cristiana",
-    nombre: "Casa De Fe Cruzada Cristiana",
-    categoria: "Iglesias y Centros Religiosos",
-    categoriaId: "iglesias",
-    template: "general",
-    verificado: true,
-    destacado: false,
-    rating: 4.9,
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGeeYKOy7PUGOEeY_VJ6kvPeLKjMcECRu10EWuZEz3S9ojRxfxLjUqjFs&s=10",
-    portada: "/media/negocios_media/celebracion_1.jpeg",
-    descripcion: "Centro cristiano comunitario enfocado en celebraciones, capacitaciones espirituales y discipulados para niños y familias.",
-    servicios: ["Celebraciones", "Capacitaciones", "Escuela para niños"],
-    productos: [
-      { name: "Celebraciones", price: "Sábados", image: "/media/negocios_media/celebracion_1.jpeg", hasDelivery: false },
-      { name: "Capacitaciones", price: "Disponible", image: "/media/negocios_media/Discipulados_3.jpeg", hasDelivery: true },
-      { name: "Escuela para niños", price: "Disponible", image: "/media/negocios_media/celebracion_3.jpeg", hasDelivery: true }
+    "id": 9,
+    "slug": "casa-de-fe-cruzada-cristiana",
+    "nombre": "Casa De Fe Cruzada Cristiana",
+    "categoria": "Iglesias y Centros Religiosos",
+    "categoriaId": "iglesias",
+    "template": "general",
+    "verificado": true,
+    "destacado": false,
+    "rating": 4.9,
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGeeYKOy7PUGOEeY_VJ6kvPeLKjMcECRu10EWuZEz3S9ojRxfxLjUqjFs&s=10",
+    "portada": "/media/negocios_media/celebracion_1.jpeg",
+    "descripcion": "Centro cristiano comunitario enfocado en celebraciones, capacitaciones espirituales y discipulados para niños y familias.",
+    "servicios": [
+      "Celebraciones",
+      "Capacitaciones",
+      "Escuela para niños"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Celebraciones",
+        "price": "Sábados",
+        "image": "/media/negocios_media/celebracion_1.jpeg",
+        "hasDelivery": false
+      },
+      {
+        "name": "Capacitaciones",
+        "price": "Disponible",
+        "image": "/media/negocios_media/Discipulados_3.jpeg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Escuela para niños",
+        "price": "Disponible",
+        "image": "/media/negocios_media/celebracion_3.jpeg",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "/media/negocios_media/celebracion_1.jpeg",
       "/media/negocios_media/Discipulados_3.jpeg",
       "/media/negocios_media/celebracion_3.jpeg"
     ],
-    contacto: {
-      telefono: "316 2468753",
-      whatsapp: "573162468753",
-      email: "contacto@casadefe.org"
+    "contacto": {
+      "telefono": "316 2468753",
+      "whatsapp": "573162468753",
+      "email": "contacto@casadefe.org"
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Cl. 10 #10-45, Leticia, Amazonas",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.825603710775!2d-69.9458!3d-4.2098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMTInMzUuMyJTIDY5wrA1Nic0NC45Ilc!5e0!3m2!1ses!2sco!4v1620000000000!5m2!1ses!2sco"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Cl. 10 #10-45, Leticia, Amazonas",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3981.825603710775!2d-69.9458!3d-4.2098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMTInMzUuMyJTIDY5wrA1Nic0NC45Ilc!5e0!3m2!1ses!2sco!4v1620000000000!5m2!1ses!2sco"
     },
-    horario: {
-      Abrimos: "Sábados y Domingos según programación"
+    "horario": {
+      "Abrimos": "Sábados y Domingos según programación",
+      "festivos": ""
     },
-    redes: {
-      facebook: "https://facebook.com/casadefe",
-      youtube: "https://youtube.com/c/casadefe",
-      tiktok: "https://tiktok.com/@casadefe",
-      instagram: "https://instagram.com/casadefe",
-      website: "https://casadefe.org"
+    "redes": {
+      "facebook": "https://facebook.com/casadefe",
+      "youtube": "https://youtube.com/c/casadefe",
+      "tiktok": "https://tiktok.com/@casadefe",
+      "instagram": "https://instagram.com/casadefe",
+      "website": "https://casadefe.org"
     }
   },
   {
-    id: 10,
-    slug: "barriguita-y-mas-barriga",
-    nombre: "Barriguita y más Barriga",
-    categoria: "Restaurante / Cómida Rápida",
-    categoriaId: "restaurantes",
-    template: "restaurante",
-    verificado: true,
-    destacado: true,
-    rating: 4.8,
-    logo: "/media/negocios_media/raul-pizzas.jpeg",
-    portada: "https://res.cloudinary.com/ff1icofb/image/upload/f_auto/q_auto/barriguita.jpg",
-    descripcion: "🍔🍕 ¡En Barriguita y Más Barriga comen más y ahorran más! Disfruta las mejores hamburguesas, pizzas y hot dogs con nuestras súper promos familiares. ¡Pide tu combo favorito ahora por QBN y recíbelo caliente en casa! 🌭🔥.",
-    servicios: ["Hamburguesas", "Perro Calientes", "Sándwich de Pollo", "Pizzas", "Combos Familiares"],
-    productos: [
-      { name: "Desayuno Amazónico", price: "$15.000", image: "https://images.unsplash.com/photo-1493770348161-369560ae357d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: true },
-      { name: "Café Expreso Doble", price: "$4.500", image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: false },
-      { name: "Sándwich de Pollo", price: "$12.000", image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60", hasDelivery: true }
+    "id": 10,
+    "slug": "barriguita-y-mas-barriga",
+    "nombre": "Barriguita y más Barriga",
+    "categoria": "Restaurante / Cómida Rápida",
+    "categoriaId": "restaurantes",
+    "template": "restaurante",
+    "verificado": true,
+    "destacado": true,
+    "rating": 4.8,
+    "logo": "/media/negocios_media/raul-pizzas.jpeg",
+    "portada": "https://res.cloudinary.com/ff1icofb/image/upload/f_auto/q_auto/barriguita.jpg",
+    "descripcion": "🍔🍕 ¡En Barriguita y Más Barriga comen más y ahorran más! Disfruta las mejores hamburguesas, pizzas y hot dogs con nuestras súper promos familiares. ¡Pide tu combo favorito ahora por QBN y recíbelo caliente en casa! 🌭🔥.",
+    "servicios": [
+      "Hamburguesas",
+      "Perro Calientes",
+      "Sándwich de Pollo",
+      "Pizzas",
+      "Combos Familiares"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "Desayuno Amazónico",
+        "price": "$15.000",
+        "image": "https://media-cdn.tripadvisor.com/media/photo-s/1c/57/fb/17/desayuno-amazonico-y.jpg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Café Expreso Doble",
+        "price": "$4.500",
+        "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60",
+        "hasDelivery": false
+      },
+      {
+        "name": "Sándwich de Pollo",
+        "price": "$12.000",
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=60",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://res.cloudinary.com/ff1icofb/image/upload/v1795585601/raul_2.jpg",
       "https://res.cloudinary.com/ff1icofb/image/upload/v1795585597/raul_3.jpg",
       "https://res.cloudinary.com/ff1icofb/image/upload/v1795585591/raul_4.jpg",
@@ -436,225 +617,248 @@ export const negocios = [
       "https://res.cloudinary.com/ff1icofb/image/upload/v1795585224/barriguita.jpg",
       "https://res.cloudinary.com/ff1icofb/image/upload/v1795585084/portada.jpg"
     ],
-    contacto: {
-      telefono: "3229747685",
-      whatsapp: "573229747685",
-      email: ""
+    "contacto": {
+      "telefono": "3229747685",
+      "whatsapp": "573229747685",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Zona Centro, Leticia",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.9908345201648!2d-69.9414214!3d-4.2220477999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f1001e55db1d%3A0x1d3baa7d1143b655!2sBarrio%20porvenir!5e0!3m2!1ses-419!2sco!4v1795584447184!5m2!1ses-419!2sco"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Zona Centro, Leticia",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.9908345201648!2d-69.9414214!3d-4.2220477999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f1001e55db1d%3A0x1d3baa7d1143b655!2sBarrio%20porvenir!5e0!3m2!1ses-419!2sco!4v1795584447184!5m2!1ses-419!2sco"
     },
-    horario: {
-      Abrimos: "Lunes a domingo: 7:00 AM - 10:00 PM"
+    "horario": {
+      "Abrimos": "Lunes a domingo: 7:00 AM - 10:00 PM",
+      "festivos": ""
     },
-    redes: {
-      facebook: "",
-      youtube: "",
-      tiktok: "",
-      instagram: "",
-      website: ""
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-    id: 11,
-    slug: "bloomkstore",
-    nombre: "Bloomkstore",
-    categoria: "Tiendas K-Pop",
-    categoriaId: "tiendas",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 4.9,
-    logo: "/media/negocios_media/Bloom/Bloom.jpeg",
-    portada: "/media/negocios_media/Bloom/Bloom_2.jpeg",
-    descripcion: "La tienda K-Pop en Leticia para fans reales✨. K-Pop kits, Bias kits, Mystery packs y mercancía exclusiva.",
-    servicios: ["K-Pop kits", "Bias kits", "Mystery packs"],
-    productos: [
-      { name: "K-Pop kits", price: "$18.000", image: "/media/negocios_media/Bloom/Bloom_2.jpeg", hasDelivery: true },
-      { name: "Bias kits", price: "$15.000", image: "/media/negocios_media/Bloom/Blom_1.jpeg", hasDelivery: true },
-      { name: "Mystery packs", price: "$20.000", image: "/media/negocios_media/Bloom/Bloom_3.jpeg", hasDelivery: true }
+    "id": 11,
+    "slug": "bloomkstore",
+    "nombre": "Bloomkstore",
+    "categoria": "Tiendas K-Pop",
+    "categoriaId": "tiendas",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 4.9,
+    "logo": "/media/negocios_media/Bloom/Bloom.jpeg",
+    "portada": "/media/negocios_media/Bloom/Bloom_2.jpeg",
+    "descripcion": "La tienda K-Pop en Leticia para fans reales✨. K-Pop kits, Bias kits, Mystery packs y mercancía exclusiva.",
+    "servicios": [
+      "K-Pop kits",
+      "Bias kits",
+      "Mystery packs"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "K-Pop kits",
+        "price": "$18.000",
+        "image": "/media/negocios_media/Bloom/Bloom_2.jpeg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Bias kits",
+        "price": "$15.000",
+        "image": "/media/negocios_media/Bloom/Blom_1.jpeg",
+        "hasDelivery": true
+      },
+      {
+        "name": "Mystery packs",
+        "price": "$20.000",
+        "image": "/media/negocios_media/Bloom/Bloom_3.jpeg",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "/media/negocios_media/Bloom/Bloom.jpeg",
       "/media/negocios_media/Bloom/Bloom_2.jpeg",
       "/media/negocios_media/Bloom/Blom_1.jpeg",
       "/media/negocios_media/Bloom/Bloom_3.jpeg"
     ],
-    contacto: {
-      telefono: "310 6006061",
-      whatsapp: "573106006061",
-      email: ""
+    "contacto": {
+      "telefono": "310 6006061",
+      "whatsapp": "573106006061",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: ""
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": ""
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
-      festivos: "Domingos y festivos: 8:30 am - 12:00 pm"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
+      "festivos": "Domingos y festivos: 8:30 am - 12:00 pm"
     },
-    redes: {
-      instagram: "https://www.instagram.com/bloomkstore_let?igsh=aTJmZmYxNWRtZ2Zt&utm_source=qr",
-      tiktok: "https://www.tiktok.com/@bloomkstore_let?_r=1&_t=ZS-98wLnYQFuMv",
-      facebook: "",
-      youtube: "",
-      website: "@bloomkstore_let"
+    "redes": {
+      "instagram": "https://www.instagram.com/bloomkstore_let?igsh=aTJmZmYxNWRtZ2Zt&utm_source=qr",
+      "tiktok": "https://www.tiktok.com/@bloomkstore_let?_r=1&_t=ZS-98wLnYQFuMv",
+      "facebook": "",
+      "youtube": "",
+      "website": "@bloomkstore_let"
     }
   },
-    {
-    id: 12,
-    slug: "Drogueria-Gloria",
-    nombre: "Drogueria Gloria",
-    categoria: "Droguerias",
-    categoriaId: "droguerias",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 5.0,
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI00FKf6svdsBM8eSJfd2VgI4picRb_DkQBbp-OG1ElEsKYVJSpT2eK4jg&s=10",
-    portada: "https://www.drogueriagloria.com/wp-content/uploads/2025/03/DG-GLORIA.png",
-    descripcion: "Droguerías Gloria encuentra medicamentos, productos populares y una gran variedad de productos en nuestros 10 puntos de venta en la ciudad ¡Te esperamos!.",
-    servicios: ["Farmacia", "Productos Populares", "Perfumeria y cosmeticos"],
-    productos: [
-      { name: "ACEITE JJ 100 ML BET TIME", price: "$15.000", image: "https://www.drogueriagloria.com/wp-content/uploads/2024/07/7702031734628-310x310.jpg", hasDelivery: true },
+  {
+    "id": 12,
+    "slug": "Drogueria-Gloria",
+    "nombre": "Drogueria Gloria",
+    "categoria": "Droguerias",
+    "categoriaId": "droguerias",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 5,
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI00FKf6svdsBM8eSJfd2VgI4picRb_DkQBbp-OG1ElEsKYVJSpT2eK4jg&s=10",
+    "portada": "https://www.drogueriagloria.com/wp-content/uploads/2025/03/DG-GLORIA.png",
+    "descripcion": "Droguerías Gloria encuentra medicamentos, productos populares y una gran variedad de productos en nuestros 10 puntos de venta en la ciudad ¡Te esperamos!.",
+    "servicios": [
+      "Farmacia",
+      "Productos Populares",
+      "Perfumeria y cosmeticos"
     ],
-    galeria: [
+    "productos": [
+      {
+        "name": "ACEITE JJ 100 ML BET TIME",
+        "price": "$15.000",
+        "image": "https://www.drogueriagloria.com/wp-content/uploads/2024/07/7702031734628-310x310.jpg",
+        "hasDelivery": true
+      }
+    ],
+    "galeria": [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlX2fPB-NxZiQrIBWLTEFio4_YpQdVItS-ILijkZWXkGs_uYHYGFmX_7VW&s=10",
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOel0v_0KBlnm9LW6VcmqU44R2XEuoZU743nlvlKm_J9bt7uKin4b5PS-I&s=10",
       "https://farmacolombia.com/img/amazonas/leticia/9.jpg",
       "https://farmacolombia.com/img/amazonas/leticia/1.jpg"
     ],
-    contacto: {
-      telefono: "3132587678",
-      whatsapp: "573144618719",
-      email: ""
+    "contacto": {
+      "telefono": "3132587678",
+      "whatsapp": "573144618719",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: "https://maps.app.goo.gl/ozr5Adcfi4YqrK3h8"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": "https://maps.app.goo.gl/ozr5Adcfi4YqrK3h8"
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
-      festivos: "Domingos y festivos: 8:30 am - 12:00 pm"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
+      "festivos": "Domingos y festivos: 8:30 am - 12:00 pm"
     },
-    redes: {
-      instagram: "https://www.instagram.com/drogueriagloria_leticia/"
+    "redes": {
+      "instagram": "https://www.instagram.com/drogueriagloria_leticia/"
     }
   },
-    {
-    id: 13,
-    slug: "artesanias-ngae",
-    nombre: "Artesanías y Detalles Turísticos NGAE",
-    categoria: "Artesanias",
-    categoriaId: "artesanias",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 5.0,
-    logo: "/media/negocios_media/NGAE/LOGO_NGAE.png",
-    portada: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6iC9UpqtFtoH5st394qEPxE6Wkkcr_fsWbENPjLSapJ2JVQjgUcBLedA&s=10",
-    descripcion: "Descubre la esencia del Amazonas a través de artesanías, recuerdos y detalles elaborados con identidad y tradición. Encuentra productos únicos para llevar contigo un pedacito de nuestra cultura y regalar experiencias que perduran.",
-    servicios: ["Artesanias", "Detalles", "Abanicos", "Canastas", "Chambira", "Cultura"],
-    galeria: [
+  {
+    "id": 13,
+    "slug": "artesanias-ngae",
+    "nombre": "Artesanías y Detalles Turísticos NGAE",
+    "categoria": "Artesanias",
+    "categoriaId": "artesanias",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 5,
+    "logo": "/media/negocios_media/NGAE/LOGO_NGAE.png",
+    "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6iC9UpqtFtoH5st394qEPxE6Wkkcr_fsWbENPjLSapJ2JVQjgUcBLedA&s=10",
+    "descripcion": "Descubre la esencia del Amazonas a través de artesanías, recuerdos y detalles elaborados con identidad y tradición. Encuentra productos únicos para llevar contigo un pedacito de nuestra cultura y regalar experiencias que perduran.",
+    "servicios": [
+      "Artesanias",
+      "Detalles",
+      "Abanicos",
+      "Canastas",
+      "Chambira",
+      "Cultura"
+    ],
+    "productos": [],
+    "galeria": [
       "/media/negocios_media/NGAE/Artesania_1.jpg",
       "/media/negocios_media/NGAE/Artesania_Abanico.jpg",
       "/media/negocios_media/NGAE/Artesania_Canastas.jpg",
-      "/media/negocios_media/NGAE/Artesania_Aretes.jpg",
+      "/media/negocios_media/NGAE/Artesania_Aretes.jpg"
     ],
-    contacto: {
-      telefono: "320 8308022",
-      whatsapp: "57320 8308022",
-      email: ""
+    "contacto": {
+      "telefono": "320 8308022",
+      "whatsapp": "57320 8308022",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68772338918012!2d-69.93348802478089!3d-4.219562097385725!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788835749664!5m2!1ses-419!2sco"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68772338918012!2d-69.93348802478089!3d-4.219562097385725!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788835749664!5m2!1ses-419!2sco"
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
-      festivos: "Domingos y festivos: 8:30 am - 12:00 pm"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
+      "festivos": "Domingos y festivos: 8:30 am - 12:00 pm"
     },
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
+    }
   },
   {
-    id: 14,
-    slug: "helados-ngae",
-    nombre: "Tienda, Heladería y Purichis",
-    categoria: "Postres y Helados",
-    categoriaId: "postres",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 5.0,
-    logo: "/media/negocios_media/NGAE/NGAE-Artesanal.png",
-    portada: "/media/negocios_media/NGAE/Paletas.jpg",
-    descripcion: "¡Sabor, frescura y tradición en un solo lugar! Disfruta deliciosos purichis y helados artesanales, además de productos para compartir y refrescarte. Una parada perfecta para disfrutar en familia y vivir un dulce momento. Puedes hacer tu pedido por whatsap.",
-    servicios: ["Helados", "Purichis", "Mekatos", "Vendemos en eventos", "Entregas a domicilio", "Artesanal"],
-    galeria: [
+    "id": 14,
+    "slug": "helados-ngae",
+    "nombre": "Tienda, Heladería y Purichis",
+    "categoria": "Postres y Helados",
+    "categoriaId": "postres",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 5,
+    "logo": "/media/negocios_media/NGAE/NGAE-Artesanal.png",
+    "portada": "/media/negocios_media/NGAE/Paletas.jpg",
+    "descripcion": "¡Sabor, frescura y tradición en un solo lugar! Disfruta deliciosos purichis y helados artesanales, además de productos para compartir y refrescarte. Una parada perfecta para disfrutar en familia y vivir un dulce momento. Puedes hacer tu pedido por whatsap.",
+    "servicios": [
+      "Helados",
+      "Purichis",
+      "Mekatos",
+      "Vendemos en eventos",
+      "Entregas a domicilio",
+      "Artesanal"
+    ],
+    "productos": [],
+    "galeria": [
       "/media/negocios_media/NGAE/Asai.jpg",
       "/media/negocios_media/NGAE/Paletas.jpg",
       "https://experienciasclub.com/wp-content/uploads/2020/10/b9c44b16-9041-4423-b664-2ebc2737d46d.jpg",
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWVl9WmCoZO3oJtQL_pCpVAvzaWZMme2U20qgS4W4sfQ&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWVl9WmCoZO3oJtQL_pCpVAvzaWZMme2U20qgS4W4sfQ&s=10"
     ],
-    contacto: {
-      telefono: "320 8308022",
-      whatsapp: "57320 8308022",
-      email: ""
+    "contacto": {
+      "telefono": "320 8308022",
+      "whatsapp": "57320 8308022",
+      "email": ""
     },
-    ubicacion: {
-      ciudad: "Leticia",
-      departamento: "Amazonas",
-      direccion: "Leticia, Amazonas",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68772338918012!2d-69.93348802478089!3d-4.219562097385725!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788835749664!5m2!1ses-419!2sco"
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Leticia, Amazonas",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68772338918012!2d-69.93348802478089!3d-4.219562097385725!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788835749664!5m2!1ses-419!2sco"
     },
-    horario: {
-      Abrimos: "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
-      festivos: "Domingos y festivos: 8:30 am - 12:00 pm"
+    "horario": {
+      "Abrimos": "Lunes a sábado: 7:30 am - 12:00 pm | 2:00 pm - 6:15 pm",
+      "festivos": "Domingos y festivos: 8:30 am - 12:00 pm"
     },
-  },
-  {
-    id: 15,
-    slug: "exito-bogota",
-    nombre: "Almacenes Éxito",
-    categoria: "Supermercados y Almacenes",
-    categoriaId: "cajita",
-    template: "general",
-    verificado: true,
-    destacado: true,
-    rating: 4.9,
-    logo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Almacenes_exito_logo.svg/1280px-Almacenes_exito_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    portada: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Exito_Colombia.jpg/330px-Exito_Colombia.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    descripcion: "¡Todo lo que necesitas al mejor precio! Encuentra gran variedad de víveres, abarrotes, productos para el hogar, tecnología, moda y mucho más. Calidad garantizada y facilidad para tus compras diarias. ¡Pide fácil y recibe en casa!",
-    servicios: ["Supermercado", "Electrodomésticos", "Moda y Hogar", "Entregas a domicilio", "Pagos con tarjeta", "Mercado por WhatsApp"],
-    galeria: [
-      "https://img.lalr.co/cms/2021/05/11132745/Grupo-%C3%89xito.jpg?size=xl",
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8FL_LYYhvohH9mP_mC7k4HbPDL8BnfrO93c6GvHVIdmfiEVX1NqxnETtA&s=10",
-      "https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&q=80&w=800",
-    ],
-    contacto: {
-      telefono: "310 1234567",
-      whatsapp: "573101234567",
-      email: "servicioalcliente@exito-demo.com"
-    },
-    ubicacion: {
-      ciudad: "Bogota",
-      departamento: "Cundinamarca",
-      direccion: "Zona Comercial, Bogota, Cundinamarca",
-      mapUrl: "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d248.68772338918012!2d-69.93348802478089!3d-4.219562097385725!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1788835749664!5m2!1ses-419!2sco"
-    },
-    horario: {
-      Abrimos: "Lunes a sábado: 8:00 am - 8:00 pm",
-      festivos: "Domingos y festivos: 9:00 am - 6:00 pm"
-    },
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
+    }
   },
   {
     "id": 16,
@@ -676,6 +880,7 @@ export const negocios = [
       "Cátalogo en PDF",
       "Ropa y Accesorios Para Dama"
     ],
+    "productos": [],
     "galeria": [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo-exL7CRx6NSRiLEzLt1mmxpJv5Cs41bVlFffsFj3yxyPQm2pODHdGLw&s=10",
       "https://images.unsplash.com/photo-1714143136372-ddaf8b606da7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
@@ -696,129 +901,160 @@ export const negocios = [
     "horario": {
       "Abrimos": "Lunes a sábado: 8:00 am - 8:00 pm",
       "festivos": "Domingos y festivos: 9:00 am - 6:00 pm"
+    },
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
     }
   },
   {
-  "id": 17,
-  "slug": "flores-limpiapipas-lz",
-  "nombre": "Floristeria Limpiapipas L & Z",
-  "categoria": "Floristerias",
-  "categoriaId": "floristeria",
-  "template": "general",
-  "verificado": true,
-  "destacado": true,
-  "rating": 5,
-  "logo": "https://res.cloudinary.com/ff1icofb/image/upload/v1795586152/zolly_3.png",
-  "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-5VT7haIQ_R_t6HoJ-zv-PNG5XIh0-mScqy9lmikSET9DRLx-wY-btIC&s=10",
-  "descripcion": "✨💐 ¡Regala algo único que nunca se marchita! Flores artesanales elaboradas en limpiapipas con textura suave tipo peluche. Diseños lindos, coloridos y hechos con amor para sorprender a esa persona especial. 🧸🌸 ¡Encuéntranos y pide ya en QBN! 🛍️",
-  "servicios": [
-    "Flores",
-    "Detalles",
-    "Regalos con Mucho Amor",
-    "Pedidos y a Domicilios y Entrega Sorpresas"
-  ],
-  "galeria": [
-    "https://res.cloudinary.com/ff1icofb/image/upload/v1795586138/zolly_1.png",
-    "https://res.cloudinary.com/ff1icofb/image/upload/v1795586147/zolly_4.png",
-    "https://res.cloudinary.com/ff1icofb/image/upload/v1795586142/zolly_2.png",
-    "https://res.cloudinary.com/ff1icofb/image/upload/v1795586152/zolly_3.png"
-  ],
-  "contacto": {
-    "telefono": "322 9038141",
-    "whatsapp": "57322 9038141",
-    "email": "floreslimpiapipaslz@gmail.com"
-  },
-  "ubicacion": {
-    "ciudad": "Leticia",
-    "departamento": "Amazonas",
-    "direccion": "Barrio Colombia",
-    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d574.6529121015377!2d-69.93386313723187!3d-4.2192403615318845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f14c36488fbf%3A0xd9b14597a7c636c0!2sLeticia%2C%20Amazonas!5e0!3m2!1ses-419!2sco!4v1795586357380!5m2!1ses-419!2sco"
-  },
-  "horario": {
-    "Abrimos": "Lunes a sábado: 8:00 am - 8:00 pm",
-    "festivos": "Domingos y festivos: 9:00 am - 6:00 pm"
-  }
+    "id": 17,
+    "slug": "flores-limpiapipas-lz",
+    "nombre": "Floristeria Limpiapipas L & Z",
+    "categoria": "Floristerias",
+    "categoriaId": "floristeria",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 5,
+    "logo": "https://res.cloudinary.com/ff1icofb/image/upload/v1795586152/zolly_3.png",
+    "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi-5VT7haIQ_R_t6HoJ-zv-PNG5XIh0-mScqy9lmikSET9DRLx-wY-btIC&s=10",
+    "descripcion": "✨💐 ¡Regala algo único que nunca se marchita! Flores artesanales elaboradas en limpiapipas con textura suave tipo peluche. Diseños lindos, coloridos y hechos con amor para sorprender a esa persona especial. 🧸🌸 ¡Encuéntranos y pide ya en QBN! 🛍️",
+    "servicios": [
+      "Flores",
+      "Detalles",
+      "Regalos con Mucho Amor",
+      "Pedidos y a Domicilios y Entrega Sorpresas"
+    ],
+    "productos": [],
+    "galeria": [
+      "https://res.cloudinary.com/ff1icofb/image/upload/v1795586138/zolly_1.png",
+      "https://res.cloudinary.com/ff1icofb/image/upload/v1795586147/zolly_4.png",
+      "https://res.cloudinary.com/ff1icofb/image/upload/v1795586142/zolly_2.png",
+      "https://res.cloudinary.com/ff1icofb/image/upload/v1795586152/zolly_3.png"
+    ],
+    "contacto": {
+      "telefono": "322 9038141",
+      "whatsapp": "57322 9038141",
+      "email": "floreslimpiapipaslz@gmail.com"
+    },
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "Barrio Colombia",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d574.6529121015377!2d-69.93386313723187!3d-4.2192403615318845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f14c36488fbf%3A0xd9b14597a7c636c0!2sLeticia%2C%20Amazonas!5e0!3m2!1ses-419!2sco!4v1795586357380!5m2!1ses-419!2sco"
+    },
+    "horario": {
+      "Abrimos": "Lunes a sábado: 8:00 am - 8:00 pm",
+      "festivos": "Domingos y festivos: 9:00 am - 6:00 pm"
+    },
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
+    }
   },
   {
-  "id": 18,
-  "slug": "tierras-amazonicas",
-  "nombre": "Bar Restaurante Tierras Amazónicas",
-  "categoria": "Restaurantes y Comida",
-  "categoriaId": "restaurantes",
-  "template": "general",
-  "verificado": true,
-  "destacado": true,
-  "rating": 5,
-  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPropgBwaolKpcJo2BmuPJbpzRURWzSoNWH_bjTMbyxUxYkgQpNFZK54M&s=10",
-  "portada": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/f2/65/8c/photo0jpg.jpg?w=1200&h=1200&s=1",
-  "descripcion": "Bar Restaurante Tierras Amazónicas es un reconocido restaurante y bar en el centro de Leticia, Amazonas, especializado en cocina de autor que fusiona la gastronomía tradicional de la triple frontera (Colombia, Brasil y Perú).",
-  "servicios": [
-    "RESTAURANTE",
-    "COMIDAS TIPICAS DEL AMAZONAS",
-    "BAR",
-    "EVENTOS"
-  ],
-  "galeria": [
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtOj8qw4siVVbBDLQlEp0hKgukf97fFmbCoy_VuNoYiXs6DQq_eys2t_I&s=10",
-    "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/2025/06/restaurantes-tierras-amazonicas-Tucunare-Frito.jpg",
-    "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/2025/06/restaurantes-tierras-amazonicas-Medallon-al-grille.jpg",
-    "https://images.happycow.net/venues/1024/30/03/hcmp300340_2549858.jpeg"
-  ],
-  "contacto": {
-    "telefono": "85924748",
-    "whatsapp": "314 3956198",
-    "email": ""
+    "id": 18,
+    "slug": "tierras-amazonicas",
+    "nombre": "Bar Restaurante Tierras Amazónicas",
+    "categoria": "Restaurantes y Comida",
+    "categoriaId": "restaurantes",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 5,
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPropgBwaolKpcJo2BmuPJbpzRURWzSoNWH_bjTMbyxUxYkgQpNFZK54M&s=10",
+    "portada": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/f2/65/8c/photo0jpg.jpg?w=1200&h=1200&s=1",
+    "descripcion": "Bar Restaurante Tierras Amazónicas es un reconocido restaurante y bar en el centro de Leticia, Amazonas, especializado en cocina de autor que fusiona la gastronomía tradicional de la triple frontera (Colombia, Brasil y Perú).",
+    "servicios": [
+      "RESTAURANTE",
+      "COMIDAS TIPICAS DEL AMAZONAS",
+      "BAR",
+      "EVENTOS"
+    ],
+    "productos": [],
+    "galeria": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtOj8qw4siVVbBDLQlEp0hKgukf97fFmbCoy_VuNoYiXs6DQq_eys2t_I&s=10",
+      "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/2025/06/restaurantes-tierras-amazonicas-Tucunare-Frito.jpg",
+      "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/2025/06/restaurantes-tierras-amazonicas-Medallon-al-grille.jpg",
+      "https://images.happycow.net/venues/1024/30/03/hcmp300340_2549858.jpeg"
+    ],
+    "contacto": {
+      "telefono": "85924748",
+      "whatsapp": "314 3956198",
+      "email": ""
+    },
+    "ubicacion": {
+      "ciudad": "LETICIA",
+      "departamento": "AMAZONAS",
+      "direccion": "Calle 8 #7-50, Leticia, Amazonas 910001",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.6892366685367!2d-69.9390359140292!3d-4.214833858052262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f14e8fd16c95%3A0x61ccf4d74014ae0e!2sBar%20Restaurante%20Tierras%20Amaz%C3%B3nicas!5e0!3m2!1ses-419!2sco!4v1797938727709!5m2!1ses-419!2sco"
+    },
+    "horario": {
+      "Abrimos": "11:30 a.m. a 9:00  p.m.",
+      "festivos": ""
+    },
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
+    }
   },
-  "ubicacion": {
-    "ciudad": "LETICIA",
-    "departamento": "AMAZONAS",
-    "direccion": "Calle 8 #7-50, Leticia, Amazonas 910001",
-    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248.6892366685367!2d-69.9390359140292!3d-4.214833858052262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f14e8fd16c95%3A0x61ccf4d74014ae0e!2sBar%20Restaurante%20Tierras%20Amaz%C3%B3nicas!5e0!3m2!1ses-419!2sco!4v1797938727709!5m2!1ses-419!2sco"
-  },
-  "horario": {
-    "Abrimos": "11:30 a.m. a 9:00  p.m.",
-    "festivos": ""
-  },
-},
-{
-  "id": 19,
-  "slug": "mundo-amazonico",
-  "nombre": "Parque Ecológico Mundo Amazónico",
-  "categoria": "Atracciones Turisticas",
-  "categoriaId": "turismo",
-  "template": "general",
-  "verificado": true,
-  "destacado": true,
-  "rating": 4.8,
-  "logo": "https://delamazonas.com/wp-content/uploads/2020/11/8143819547_a12fc9671d_c.jpg",
-  "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-NVL77tsjvZ6DFmv0mtP7H7XQoHRGVcH4Hm69HHy_T14Lb5Lh2XPJxpSF&s=10",
-  "descripcion": "El Parque Ecológico Mundo Amazónico es una reserva natural privada y centro de educación ambiental ubicado a unos 21 minutos en vehículo desde el centro de Leticia, Amazonas.",
-  "servicios": [
-    "TURISMO",
-    "AVISTAMIENTO DE AVES",
-    "CAMINATAS ECOLOGICAS",
-    "MUSEO"
-  ],
-  "galeria": [
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgZi0A1Fbo97tLjhK7n-VFtyJw9K-CmEsS-orgd5sjuc6FBf4UiUMWs_I_&s=10",
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0liPcn_iIl0yuoXWo_ZOTOCi4FUVyc72deyxBHlS4i2OrQkSHna3lI3&s=10",
-    "https://f.civitatis.com/colombia/leticia/galeria/big/parque-ecologico-mundo-amazonico-basico-2.jpg",
-    "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/02/68/74/0d/aromaticas-y-medicinales.jpg?w=600&h=400&s=1"
-  ],
-  "contacto": {
-    "telefono": "3222840748",
-    "whatsapp": "3222840748",
-    "email": ""
-  },
-  "ubicacion": {
-    "ciudad": "Leticia",
-    "departamento": "Amazonas",
-    "direccion": "km 7, Leticia, Amazonas 910001",
-    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.373654151227!2d-69.930791!3d-4.146705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f63e1b455625%3A0x5e7e23275c8b804!2sParque%20Mundo%20Amaz%C3%B3nico!5e0!3m2!1ses!2sco!4v1798111759955!5m2!1ses!2sco"
-  },
-  "horario": {
-    "Abrimos": "8:00 am",
-    "festivos": "8:00 am"
+  {
+    "id": 19,
+    "slug": "mundo-amazonico",
+    "nombre": "Parque Ecológico Mundo Amazónico",
+    "categoria": "Atracciones Turisticas",
+    "categoriaId": "turismo",
+    "template": "general",
+    "verificado": true,
+    "destacado": true,
+    "rating": 4.8,
+    "logo": "https://delamazonas.com/wp-content/uploads/2020/11/8143819547_a12fc9671d_c.jpg",
+    "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-NVL77tsjvZ6DFmv0mtP7H7XQoHRGVcH4Hm69HHy_T14Lb5Lh2XPJxpSF&s=10",
+    "descripcion": "El Parque Ecológico Mundo Amazónico es una reserva natural privada y centro de educación ambiental ubicado a unos 21 minutos en vehículo desde el centro de Leticia, Amazonas.",
+    "servicios": [
+      "TURISMO",
+      "AVISTAMIENTO DE AVES",
+      "CAMINATAS ECOLOGICAS",
+      "MUSEO"
+    ],
+    "productos": [],
+    "galeria": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgZi0A1Fbo97tLjhK7n-VFtyJw9K-CmEsS-orgd5sjuc6FBf4UiUMWs_I_&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0liPcn_iIl0yuoXWo_ZOTOCi4FUVyc72deyxBHlS4i2OrQkSHna3lI3&s=10",
+      "https://f.civitatis.com/colombia/leticia/galeria/big/parque-ecologico-mundo-amazonico-basico-2.jpg",
+      "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/02/68/74/0d/aromaticas-y-medicinales.jpg?w=600&h=400&s=1"
+    ],
+    "contacto": {
+      "telefono": "3222840748",
+      "whatsapp": "3222840748",
+      "email": ""
+    },
+    "ubicacion": {
+      "ciudad": "Leticia",
+      "departamento": "Amazonas",
+      "direccion": "km 7, Leticia, Amazonas 910001",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.373654151227!2d-69.930791!3d-4.146705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f63e1b455625%3A0x5e7e23275c8b804!2sParque%20Mundo%20Amaz%C3%B3nico!5e0!3m2!1ses!2sco!4v1798111759955!5m2!1ses!2sco"
+    },
+    "horario": {
+      "Abrimos": "8:00 am",
+      "festivos": "8:00 am"
+    },
+    "redes": {
+      "facebook": "",
+      "youtube": "",
+      "tiktok": "",
+      "instagram": "",
+      "website": ""
+    }
   }
-},
 ];

@@ -104,16 +104,19 @@ function renderCategoryIconCards(categoriaActiva = "") {
 
   const isAllActive = !categoriaActiva;
 
+  const baseCardClasses = (active) =>
+    `group flex w-[104px] shrink-0 snap-start flex-col items-center rounded-2xl border px-2.5 py-3 text-center transition-all duration-200 active:scale-95 sm:w-[122px] sm:rounded-3xl sm:px-3 sm:py-3.5 ${
+      active
+        ? "border-[#0052FF] bg-gradient-to-b from-[#1D63ED] to-[#0052FF] text-white shadow-[0_10px_22px_rgba(0,82,255,0.28)]"
+        : "border-slate-200/80 bg-white text-[#0A0A0A] shadow-[0_4px_14px_rgba(15,23,42,0.04)] hover:-translate-y-0.5 hover:border-[#BFDBFE] hover:bg-[#EFF6FF]/60"
+    }`;
+
   const allCard = `
     <a
       href="/directorio"
       data-link
       data-reset-filters
-      class="group flex w-[92px] shrink-0 snap-start flex-col items-center justify-center rounded-2xl border p-3 text-center transition-all duration-200 active:scale-95 sm:w-[114px] sm:rounded-3xl sm:p-3.5 ${
-        isAllActive
-          ? "border-[#0052FF] bg-gradient-to-b from-[#1D63ED] to-[#0052FF] text-white shadow-[0_10px_22px_rgba(0,82,255,0.28)]"
-          : "border-slate-200/80 bg-white text-[#0A0A0A] shadow-[0_4px_14px_rgba(15,23,42,0.04)] hover:-translate-y-0.5 hover:border-[#BFDBFE] hover:bg-[#EFF6FF]/60"
-      }"
+      class="${baseCardClasses(isAllActive)}"
     >
       <div
         class="mb-2 flex h-11 w-11 items-center justify-center rounded-2xl transition-transform duration-200 group-hover:scale-105 sm:h-12 sm:w-12 ${
@@ -129,11 +132,15 @@ function renderCategoryIconCards(categoriaActiva = "") {
           <rect width="7" height="7" x="3" y="14" rx="1.5"></rect>
         </svg>
       </div>
-      <span class="w-full truncate text-[11px] font-extrabold tracking-tight sm:text-xs">Todas</span>
-      <span class="mt-1 rounded-full px-2 py-0.5 text-[10px] font-bold leading-none ${
-        isAllActive ? "bg-white/20 text-white" : "bg-slate-100 text-[#6B7280]"
-      }">
-        ${negocios.length}
+      <span class="flex min-h-[2.4em] w-full items-center justify-center text-[11px] font-extrabold leading-tight tracking-tight sm:text-xs">
+        Todas
+      </span>
+      <span class="mt-auto pt-1.5">
+        <span class="inline-block rounded-full px-2 py-0.5 text-[10px] font-bold leading-none ${
+          isAllActive ? "bg-white/20 text-white" : "bg-slate-100 text-[#6B7280]"
+        }">
+          ${negocios.length}
+        </span>
       </span>
     </a>
   `;
@@ -149,11 +156,7 @@ function renderCategoryIconCards(categoriaActiva = "") {
           href="/directorio?categoria=${encodeURIComponent(c.id)}"
           data-link
           data-category-card
-          class="group flex w-[92px] shrink-0 snap-start flex-col items-center justify-center rounded-2xl border p-3 text-center transition-all duration-200 active:scale-95 sm:w-[114px] sm:rounded-3xl sm:p-3.5 ${
-            active
-              ? "border-[#0052FF] bg-gradient-to-b from-[#1D63ED] to-[#0052FF] text-white shadow-[0_10px_22px_rgba(0,82,255,0.28)]"
-              : "border-slate-200/80 bg-white text-[#0A0A0A] shadow-[0_4px_14px_rgba(15,23,42,0.04)] hover:-translate-y-0.5 hover:border-[#BFDBFE] hover:bg-[#EFF6FF]/60"
-          }"
+          class="${baseCardClasses(active)}"
         >
           <div
             class="mb-2 flex h-11 w-11 items-center justify-center rounded-2xl text-xl transition-transform duration-200 group-hover:scale-105 sm:h-12 sm:w-12 sm:text-2xl ${
@@ -164,20 +167,25 @@ function renderCategoryIconCards(categoriaActiva = "") {
           >
             <span aria-hidden="true">${iconContent}</span>
           </div>
-          <span class="w-full truncate text-[11px] font-extrabold leading-tight tracking-tight sm:text-xs">
+          <span class="flex min-h-[2.4em] w-full items-center justify-center line-clamp-2 text-[11px] font-extrabold leading-tight tracking-tight sm:text-xs">
             ${escapeHtml(c.nombre)}
           </span>
-          <span class="mt-1 rounded-full px-2 py-0.5 text-[10px] font-bold leading-none ${
-            active ? "bg-white/20 text-white" : "bg-slate-100 text-[#6B7280]"
-          }">
-            ${count}
+          <span class="mt-auto pt-1.5">
+            <span class="inline-block rounded-full px-2 py-0.5 text-[10px] font-bold leading-none ${
+              active ? "bg-white/20 text-white" : "bg-slate-100 text-[#6B7280]"
+            }">
+              ${count}
+            </span>
           </span>
         </a>
       `;
     })
     .join("");
 
-  return allCard + catCards;
+  // Evita que la última tarjeta quede pegada al borde derecho en Safari/Android
+  const endSpacer = `<div class="w-1 shrink-0 sm:w-2 lg:hidden" aria-hidden="true"></div>`;
+
+  return allCard + catCards + endSpacer;
 }
 
 function scrollToResultsBelowSearchBar() {
@@ -588,7 +596,7 @@ export function Directorio({ search = "", categoria = "" } = {}) {
                 id="search-input"
                 type="search"
                 value="${escapeHtml(search)}"
-                placeholder="Buscar restaurantes, tiendas, servicios..."
+                placeholder="Buscar restaurantes, tiendas..."
                 autocomplete="off"
                 class="w-full rounded-2xl border border-slate-200/90 bg-white py-3.5 pl-12 pr-11 text-sm font-medium text-[#0A0A0A] shadow-[0_6px_20px_rgba(15,23,42,0.05)] placeholder:text-[#6B7280] transition focus:border-[#0052FF] focus:outline-none focus:ring-4 focus:ring-[#0052FF]/12"
               />
@@ -664,7 +672,7 @@ export function Directorio({ search = "", categoria = "" } = {}) {
 
           <div
             id="categoryTrack"
-            class="-mx-4 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-4 pb-2 pt-1 scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:-mx-6 sm:gap-3 sm:px-6 lg:mx-0 lg:px-0"
+            class="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-4 pt-2 scroll-px-4 scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:-mx-6 sm:gap-3.5 sm:px-6 sm:scroll-px-6 lg:mx-0 lg:px-1 lg:scroll-px-1"
           >
             ${renderCategoryIconCards(categoria)}
           </div>
