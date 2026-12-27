@@ -1175,4 +1175,87 @@ export const negocios = [
     "festivos": ""
   }
 },
+{
+  "id": 23,
+  "slug": "parque-santander",
+  "nombre": "Parque Santander",
+  "categoria": "Eventos y Cultura",
+  "categoriaId": "eventos",
+  "template": "general",
+  "verificado": true,
+  "destacado": false,
+  "rating": 4.8,
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQhHimNE6ygNEiGYoilhgb5tzJ8NPl1W62ClHvnnMhAu_COLf9LSa-XUA&s=10",
+  "portada": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaSe5qP-t6x4FU7dDbPsqTXFChN-wSzuWZ1_c0i1aqQw&s=10",
+  "descripcion": "El parque Santander es un parque público situado en la ciudad de Leticia, al sureste de Colombia. Su principal atractivo es estar rodeado de vegetación endémica de la amazonia, lo que convierte al parque en una reserva de aves brotogeris. ¡Acá puedes ver loritos a las 5:00 PM!",
+  "servicios": [
+    "PARQUE",
+    "ZONA FAMILIAR",
+    "NATURALEZA",
+    "AVISTAMIENTO DE AVES",
+    "ENTRADA GRATUITA"
+  ],
+  "galeria": [
+    "https://www.taleoi.com/sites/default/files/especiales/imagen-galleria/parquesantanderleticiamazonascamilo.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Parque_Santander%2C_Leticia.JPG/330px-Parque_Santander%2C_Leticia.JPG?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP6vymzENbnAHSf-jrimovkG1l75WvgrPNlgtDO0GY8jdqjH6QUnQt10hr&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIosiWPbwL2o8FZviIN5bvD3S6YKpJVbPhwAF9p3rioEH1hJwNpQamV5zn&s=10"
+  ],
+  "contacto": {
+    "telefono": "",
+    "whatsapp": "",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "Leticia",
+    "departamento": "Amazonas",
+    "direccion": "Cra. 10, Leticia, Amazonas",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.0390353790717!2d-69.9429974!3d-4.2126354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f14d89ec42f7%3A0x44779675c54374b6!2sParque%20Santander!5e0!3m2!1ses!2sco!4v1798405962828!5m2!1ses!2sco"
+  },
+  "horario": {
+    "Abrimos": "",
+    "festivos": ""
+  }
+},
+{
+  "id": 24,
+  "slug": "deli-pan",
+  "nombre": "Deli Pan Panaderia",
+  "categoria": "Panaderias",
+  "categoriaId": "panaderia",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 5,
+  "logo": "https://www.taleoi.com/sites/default/files/turismo/imagen/img-20200405-wa0046.jpg",
+  "portada": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQJe7AUWPP4PEuTpcLYAWKOaSwsbs1Qd9swSr_e7WZ2poA_r5jHH4VUxW7AH8LNaQKKMJDaeqiS4mHGyUHsqs4phWEaiNft3e6zYHP4m1BGbulelB-MccMjkm4HfJNpNRu8YxKPA=w408-h544-k-no",
+  "descripcion": "Deli Pan Panadería 🥖☕\nTu parada favorita en Leticia para disfrutar de pan fresco recién horneado, especialidad en pan de la abuela, postres y bebidas frías. ¡Visítanos o pide para llevar todos los días de 7:00 a.m. a 11:00 p.m.!",
+  "servicios": [
+    "PANADERIA",
+    "MINI TIENDA",
+    "GASEOSAS Y PRODUCTOS DEL HOGAR",
+    "ESPACIO AGRADABLE"
+  ],
+  "galeria": [
+    "https://www.laspaginasamarillasencolombia.com/wp-content/uploads/elementor/thumbs/Tipos_de_panes_colombianos-qs6lmvpy1pinle069odzs5x0e5qe1lzvd6lf7u9enw.jpg",
+    "https://panfactory.com.co/wp-content/uploads/2023/09/pan-rollo.jpg",
+    "https://i.pinimg.com/736x/e5/15/cf/e515cf9ee98cdea1bd6564e91df40eec.jpg",
+    "https://i.ytimg.com/vi/Mt4olxABF34/hqdefault.jpg"
+  ],
+  "contacto": {
+    "telefono": "3106966072",
+    "whatsapp": "3106966072",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "Leticia",
+    "departamento": "Amazonas",
+    "direccion": "Cra. 6 #8-97, Leticia, Amazonas",
+    "mapUrl": ""
+  },
+  "horario": {
+    "Abrimos": "7 a.m.a 11p.m.",
+    "festivos": "7 a.m.a 11p.m."
+  }
+},
 ];

@@ -2,6 +2,7 @@ import "./style.css";
 import { Navbar, initNavbar } from "./components/Navbar.js";
 import { Footer } from "./components/Footer.js";
 import { Home } from "./pages/Home.js";
+import { PreHome, initPreHome } from "./pages/PreHome.js";
 import { Directorio, initStickyFilter, initDirectorioEvents } from "./pages/Directorio.js";
 import { Categorias } from "./pages/Categorias.js";
 import { Negocio } from "./pages/Negocio.js";
@@ -38,7 +39,15 @@ function resetScrollToTop() {
 }
 
 function initApp() {
-  renderWithLoader();
+  const route = getRoute() || {};
+  const isPreHome =
+    route.path === "/" && localStorage.getItem("qbn_prehome_visto") !== "1";
+
+  if (isPreHome) {
+    render();
+  } else {
+    renderWithLoader();
+  }
 }
 
 function renderWithLoader() {
@@ -60,7 +69,6 @@ function renderWithLoader() {
       if (loader && typeof loader.hide === "function") {
         loader.hide();
       }
-      // Espera a que termine el fade-out de 500ms del loader solo si no vamos directo a una categoría
       setTimeout(() => {
         if (!isDirWithCategoria) resetScrollToTop();
       }, 520);
@@ -74,12 +82,25 @@ function render() {
     const path = route.path || "/";
     const params = route.params || new URLSearchParams();
 
+    const showPreHome =
+      path === "/prehome" ||
+      (path === "/" && localStorage.getItem("qbn_prehome_visto") !== "1");
+
+    if (showPreHome) {
+      app.innerHTML = `<main>${PreHome()}</main>`;
+      if (window.lucide) window.lucide.createIcons();
+      resetScrollToTop();
+      initPreHome();
+      bindEvents();
+      return;
+    }
+
     let content = "";
 
     const searchParam = params.get("q") || params.get("search") || "";
     const categoriaParam = params.get("categoria") || "";
 
-    if (path === "/") {
+    if (path === "/" || path === "/inicio") {
       content = Home(todosLosProductos);
     } else if (path === "/directorio") {
       content = Directorio({ search: searchParam, categoria: categoriaParam });
@@ -105,12 +126,19 @@ function render() {
     if (typeof initNavbar === "function") initNavbar();
     bindEvents();
 
-    if (path === "/") initTypewriter();
+    if (path === "/" || path === "/inicio") initTypewriter();
     if (path === "/directorio") {
       initStickyFilter();
       initDirectorioEvents(categoriaParam);
     }
-    if (path === "/descuentos") initDescuentosLogic(todosLosProductos);
+    if (path === "/descuentos") {
+      app.innerHTML = `<main>${DescuentosView()}</main>`;
+      if (window.lucide) window.lucide.createIcons();
+      resetScrollToTop();
+      initDescuentosLogic(todosLosProductos);
+      bindEvents();
+      return;
+    }
     if (path && path.startsWith("/negocio/")) initBusinessView();
   } catch (error) {
     console.error("🚨 ERROR CRÍTICO EN RENDER:", error);
@@ -122,6 +150,11 @@ function navigate(url) {
   history.pushState({}, "", url);
 
   const parsedUrl = new URL(url, window.location.origin);
+  if (parsedUrl.pathname === "/prehome") {
+    render();
+    return;
+  }
+
   const isDirWithCategoria =
     parsedUrl.pathname === "/directorio" && parsedUrl.searchParams.has("categoria");
 

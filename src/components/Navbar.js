@@ -15,19 +15,24 @@ export function Navbar() {
           <a href="https://registratunegocioqbn.netlify.app/how_to_start.html" class="text-sm font-semibold text-slate-600 hover:text-slate-950">Cómo funciona</a>
         </nav>
         <div class="flex items-center gap-2">
+          <a
+            href="/prehome"
+            data-link
+            aria-label="Ir al Shop / Pre-Home"
+            title="Shop"
+            class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-slate-900 hover:bg-slate-100 transition"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" stroke-linecap="round" stroke-linejoin="round" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 10a4 4 0 01-8 0" />
+            </svg>
+          </a>
           <a href="/descuentos" data-link class="hidden rounded-xl bg-slate-950 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-slate-950/10 hover:bg-indigo-700 sm:inline-flex">Ver ofertas</a>
-     <button id="mobile-menu-btn" class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-xl font-extrabold md:hidden">
-  ☰
-</button>
+          <button id="mobile-menu-btn" class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-xl font-extrabold md:hidden">
+            ☰
+          </button>
         </div>
-      </div>
-      <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 py-4 md:hidden">
-        <div class="flex flex-col gap-3">
-          <a href="/" data-link class="rounded-xl px-3 py-2 font-semibold">Inicio</a>
-          <a href="/directorio" data-link class="rounded-xl px-3 py-2 font-semibold">Directorio</a>
-          <a href="/categorias" data-link class="rounded-xl px-3 py-2 font-semibold">Categorías</a>
-        </div>
-      </div>
     </header>`;
 }
 
