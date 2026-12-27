@@ -1056,5 +1056,123 @@ export const negocios = [
       "instagram": "",
       "website": ""
     }
+  },
+  {
+  "id": 20,
+  "slug": "maju",
+  "nombre": "Detalles y Desayunos Maju",
+  "categoria": "Detalles y Piñatería",
+  "categoriaId": "detalles",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 4.8,
+  "logo": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7G-xJbb4DU-zVW7t3U-sDLrhdwGESRex2VbwESlS2sUr_wWy6lvDRkyfSkz6iW3vhpUNpOkRKx754FBmGsqx2kGypjjjriyyfJvTML5SlrurTRTWdqsV5Yz-MmSJk_fnRuixiEAM8ihrXB=s1360-w1360-h1020-rw",
+  "portada": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7W2GVC4Wea2C5gNSL0_V0wLPIU3EvOwlIve1IytB-LXiUsknUhcYqyCtodkmfu8-jkNHDvL117Tf0Pujl40bvMaNyeP5JB0HfCXkr1SITLBPtIITCekA6PmIQw6gyHrqNkkENlfdPiJcbO=s1360-w1360-h1020-rw",
+  "descripcion": "Detalles y desayunos Maju es tu tienda de regalos y sorpresas en Leticia, Amazonas. Especialistas en desayunos sorpresa a domicilio, arreglos con globos, cajas de dulces, regalos románticos y detalles personalizados para toda ocasión. Atención rápida, diseños exclusivos y entregas puntuales en toda la ciudad.",
+  "servicios": [
+    "DETALLES PARA TODA OCASIÓN",
+    "DETALLES PARA CUMPLEAÑOS",
+    "DETALLES NAVIDEÑOS",
+    "DETALLES DIA DEL AMOR Y LA AMISTAD",
+    "CELEBRA Y NOSOTROS TE AYUDAMOS CON EL DETALLE"
+  ],
+  "galeria": [
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh3yOUlz5i2RFagpezRa5YE3-S544IKpVEMc-8bCtvOoEVgMZUn-Ul3Eo&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLmCbewzN1A-jciUXsjM3rAwEYEQ_45Zun_O0DvS-SqBnVGLZQIdPASGQ&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jzk6aJngKz0HsHfLsbCyE_qUvzaK5HW8xB2pm_ekS0qykq3pnxHsOUE&s=10",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8AYaE1FjC7n82ZXoMRIQnHW04lcwbdCduqHmhnAVnEMJ1t1l5WHag3f2x&s=10"
+  ],
+  "contacto": {
+    "telefono": "318 4500601",
+    "whatsapp": "318 4500601",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "Leticia",
+    "departamento": "Amazonas",
+    "direccion": "Cl. 9 #7 41, Centro, Leticia, Amazona",
+    "mapUrl": ""
+  },
+  "horario": {
+    "Abrimos": "8:00 am",
+    "festivos": "9:00 am"
   }
+  },
+  {
+  "id": 21,
+  "slug": "sabor-killero",
+  "nombre": "Sabor Killero Amazonas",
+  "categoria": "Restaurantes y Comida",
+  "categoriaId": "restaurantes",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 5,
+  "logo": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/c3590a37043e50e3679bba4366462d93~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=1df6ee71&x-expires=1798524000&x-signature=uwAFvXK8j2j%2BhErM6%2FSRSHLfIZU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=sg1",
+  "portada": "https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/700907767_1565494421610098_4738020648866247890_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1152x2048&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pESjE9bL1Z0Q7kNvwHh6AEq&_nc_oc=Adr-TfyIGdhyZD9yQH2z_riavUIxYjvgIwjTZnBwWOAGW70yRn71PvnXVOdVt7ZmM3Q&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=pGpdfYF6vQA3D1Tih-iwGg&_nc_ss=7a389&oh=00_AQaA9g6BrEbphHffyUgq656jVRcvU4ARpUgsOTmIA-VyFw&oe=6B36A10D",
+  "descripcion": "Del Caribe al Amazonas.",
+  "servicios": [
+    "ENTREGAS A DOMICILIOS",
+    "SABOR COSTEÑO",
+    "EXPERIENCIAS GASTRONÓMICAS"
+  ],
+  "galeria": [
+    "https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/700907767_1565494421610098_4738020648866247890_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1152x2048&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pESjE9bL1Z0Q7kNvwHh6AEq&_nc_oc=Adr-TfyIGdhyZD9yQH2z_riavUIxYjvgIwjTZnBwWOAGW70yRn71PvnXVOdVt7ZmM3Q&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=pGpdfYF6vQA3D1Tih-iwGg&_nc_ss=7a389&oh=00_AQaA9g6BrEbphHffyUgq656jVRcvU4ARpUgsOTmIA-VyFw&oe=6B36A10D",
+    "https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/980707969_10164277060576569_615672148545322551_n.avif?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=taKhhgDcAz0Q7kNvwEmUElg&_nc_oc=AdpFYO-T0JqcxPdepehr1kIfHdjA4Z1o2UCueUVbof-cyoITAVbkb1wg-q84avB8vUU&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=UBeB6Z_ctlOft1RB_LzJSA&_nc_ss=7b389&oh=00_AQZY3FsOxIWTGitg_foiB7jtsbg0z3o65RYWN7f_NJaljA&oe=6B369D46"
+  ],
+  "contacto": {
+    "telefono": "3244103282",
+    "whatsapp": "3244103282",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "",
+    "departamento": "",
+    "direccion": "",
+    "mapUrl": ""
+  },
+  "horario": {
+    "Abrimos": "",
+    "festivos": ""
+  }
+},
+{
+  "id": 22,
+  "slug": "malcria",
+  "nombre": "Granizados Malcría",
+  "categoria": "Granizados",
+  "categoriaId": "granizados",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 5,
+  "logo": "https://scontent-lim1-1.cdninstagram.com/v/t51.82787-19/902954839_18080961587447786_5648694279145894976_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GFf-0TXqB57siTxAAEC0RdGEMWRObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Ni7B-QYG-N4Q7kNvwHKVMr5&_nc_oc=AdoXoZn1oinMAspLD8qYjCEPam8p6-NT6LWw-DcQ97RvIJn4Lu3ZATfBsbwqffHCwMg&_nc_zt=24&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=INvw4GSL2H6x3IGMMTvQaQ&_nc_ss=7bb8c&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaznevDdR3ywh0-4T3tMhOAaxMvdUq7REzMERgd9Cx1eQ&oe=6B366E35",
+  "portada": "https://scontent-lim1-1.cdninstagram.com/v/t51.71878-15/938234707_2378322686326754_2592917124676050186_n.jpg?stp=c0.5x0.5f_dst-jpg_e35_p150x150_tt6_u&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiU1RPUlkuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uFyizsnjzDwQ7kNvwHVEOdo&_nc_oc=AdrmTPrOlqqT8S7NnSl1wf6cJgfZm1-Bg-3y1YlOLkc7Uez4EJnMkHBE5otkqcGL6zE&_nc_zt=23&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=INvw4GSL2H6x3IGMMTvQaQ&_nc_ss=7bb8c&_nc_ct=FQQlABUKLDwVChUKAAAA&oh=00_AQapiGRFN--87_oAhLLx9UlhqWq841fzKtRh0IEvu5EYIQ&oe=6B367B58",
+  "descripcion": "En Granizados Malcría en Leticia disfrutas granizados, sodas y micheladas con sabores únicos para refrescar tus tardes. ¡Atrévete a probarlos!",
+  "servicios": [
+    "GRANIZADOS",
+    "SODAS",
+    "MICHELADAS"
+  ],
+  "galeria": [
+    "https://scontent-lim1-1.cdninstagram.com/v/t51.71878-15/938234707_2378322686326754_2592917124676050186_n.jpg?stp=c0.5x0.5f_dst-jpg_e35_p150x150_tt6_u&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiU1RPUlkuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uFyizsnjzDwQ7kNvwHVEOdo&_nc_oc=AdrmTPrOlqqT8S7NnSl1wf6cJgfZm1-Bg-3y1YlOLkc7Uez4EJnMkHBE5otkqcGL6zE&_nc_zt=23&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=INvw4GSL2H6x3IGMMTvQaQ&_nc_ss=7bb8c&_nc_ct=FQQlABUKLDwVChUKAAAA&oh=00_AQapiGRFN--87_oAhLLx9UlhqWq841fzKtRh0IEvu5EYIQ&oe=6B367B58",
+    "https://scontent-lim1-1.cdninstagram.com/v/t51.82787-19/902954839_18080961587447786_5648694279145894976_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GFf-0TXqB57siTxAAEC0RdGEMWRObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Ni7B-QYG-N4Q7kNvwHe5AH1&_nc_oc=AdqzmTU7I7VWBmuPJbvU2u0-F0p30c4_Hb6GOJrJ8EjYCxjB3KaJHnth2LiJmmeD-d0&_nc_zt=24&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=OOueRLrbkf8kgSioLclikg&_nc_ss=7bb8c&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb2pUmWtSnywNxZ9VcnEE3_g08ob5zk_B-EOKDrhdL4cw&oe=6B366E35"
+  ],
+  "contacto": {
+    "telefono": "3238505220",
+    "whatsapp": "3238505220",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "Leticia",
+    "departamento": "Amazonas",
+    "direccion": "CALLE 6 # 9 - 112",
+    "mapUrl": ""
+  },
+  "horario": {
+    "Abrimos": "",
+    "festivos": ""
+  }
+},
 ];

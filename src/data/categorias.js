@@ -24,6 +24,12 @@ export const categorias = [
     "bgColor": "#ffe4e6"
   },
   {
+    "id": "granizados",
+    "nombre": "Granizados y Enseladas de Frutas",
+    "icon": "🥤",
+    "bgColor": "#ffc3c7"
+  },
+  {
     "id": "tiendas",
     "nombre": "Tiendas y Abastos",
     "icon": "🛍️",
