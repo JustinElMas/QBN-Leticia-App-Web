@@ -286,7 +286,7 @@ export const negocios = [
       "/media/selva_tic.jpeg",
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLx6QChrUhchX2bUfPajFFmtAag583ER2C7YsfYULKNK3lMMEHQU_ZZlb&s=10",
       "https://www.estrategiamagazine.com/wp-content/uploads/2018/08/que-es-el-wi-fi.jpg",
-      "https://store-cdn.venndelo.com/shared/image-recargas-electronicas-37173-i88243-s200x200-f1.jpg",
+      "https://img.magnific.com/foto-gratis/energia-nuclear-ia-innovacion-futura-tecnologia-disruptiva_53876-129784.jpg?semt=ais_hybrid&w=740&q=80",
       "https://i.pinimg.com/564x/0f/ce/37/0fce37256b631ad8193375dc21065bb1.jpg"
     ],
     "contacto": {
@@ -1109,8 +1109,8 @@ export const negocios = [
   "verificado": true,
   "destacado": true,
   "rating": 5,
-  "logo": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/c3590a37043e50e3679bba4366462d93~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=1df6ee71&x-expires=1798524000&x-signature=uwAFvXK8j2j%2BhErM6%2FSRSHLfIZU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=sg1",
-  "portada": "https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/700907767_1565494421610098_4738020648866247890_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1152x2048&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pESjE9bL1Z0Q7kNvwHh6AEq&_nc_oc=Adr-TfyIGdhyZD9yQH2z_riavUIxYjvgIwjTZnBwWOAGW70yRn71PvnXVOdVt7ZmM3Q&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=pGpdfYF6vQA3D1Tih-iwGg&_nc_ss=7a389&oh=00_AQaA9g6BrEbphHffyUgq656jVRcvU4ARpUgsOTmIA-VyFw&oe=6B36A10D",
+  "logo": "https://res.cloudinary.com/ff1icofb/image/upload/v1798850633/sabor-killero.jpg",
+  "portada": "https://res.cloudinary.com/ff1icofb/image/upload/v1798850550/killero_2.png",
   "descripcion": "Del Caribe al Amazonas.",
   "servicios": [
     "ENTREGAS A DOMICILIOS",
@@ -1118,8 +1118,12 @@ export const negocios = [
     "EXPERIENCIAS GASTRONÓMICAS"
   ],
   "galeria": [
-    "https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/700907767_1565494421610098_4738020648866247890_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1152x2048&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=pESjE9bL1Z0Q7kNvwHh6AEq&_nc_oc=Adr-TfyIGdhyZD9yQH2z_riavUIxYjvgIwjTZnBwWOAGW70yRn71PvnXVOdVt7ZmM3Q&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=pGpdfYF6vQA3D1Tih-iwGg&_nc_ss=7a389&oh=00_AQaA9g6BrEbphHffyUgq656jVRcvU4ARpUgsOTmIA-VyFw&oe=6B36A10D",
-    "https://scontent-lim1-1.xx.fbcdn.net/v/t39.30808-6/980707969_10164277060576569_615672148545322551_n.avif?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_ohc=taKhhgDcAz0Q7kNvwEmUElg&_nc_oc=AdpFYO-T0JqcxPdepehr1kIfHdjA4Z1o2UCueUVbof-cyoITAVbkb1wg-q84avB8vUU&_nc_zt=23&_nc_ht=scontent-lim1-1.xx&_nc_gid=UBeB6Z_ctlOft1RB_LzJSA&_nc_ss=7b389&oh=00_AQZY3FsOxIWTGitg_foiB7jtsbg0z3o65RYWN7f_NJaljA&oe=6B369D46"
+    "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/e0e9c24601934a1fb315bf1420829095~tplv-photomode-image.jpeg?dr=14555&x-expires=1799020800&x-signature=k%2FGXxUToeHaGuh4pQH2awEfT19s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+    "https://p19-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/cd40eaa6a6b44160bf15040b38ccb01e~tplv-photomode-image.jpeg?dr=14555&x-expires=1799020800&x-signature=AoRahdcW7yIztT%2F8GY3E%2B8OFY6A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+    "https://p16-common-sign.tiktokcdn.com/tos-maliva-i-photomode-us/0180f34fcad542e5b41dd368f6a0201c~tplv-photomode-image.jpeg?dr=14555&x-expires=1799020800&x-signature=PnZUyGzXfdtY95LCUXXASlvIlAU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798850549/perro-suizo.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798850550/killero_2.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798850550/killero_3.png",
   ],
   "contacto": {
     "telefono": "3244103282",
@@ -1147,8 +1151,8 @@ export const negocios = [
   "verificado": true,
   "destacado": true,
   "rating": 5,
-  "logo": "https://scontent-lim1-1.cdninstagram.com/v/t51.82787-19/902954839_18080961587447786_5648694279145894976_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GFf-0TXqB57siTxAAEC0RdGEMWRObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Ni7B-QYG-N4Q7kNvwHKVMr5&_nc_oc=AdoXoZn1oinMAspLD8qYjCEPam8p6-NT6LWw-DcQ97RvIJn4Lu3ZATfBsbwqffHCwMg&_nc_zt=24&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=INvw4GSL2H6x3IGMMTvQaQ&_nc_ss=7bb8c&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQaznevDdR3ywh0-4T3tMhOAaxMvdUq7REzMERgd9Cx1eQ&oe=6B366E35",
-  "portada": "https://scontent-lim1-1.cdninstagram.com/v/t51.71878-15/938234707_2378322686326754_2592917124676050186_n.jpg?stp=c0.5x0.5f_dst-jpg_e35_p150x150_tt6_u&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiU1RPUlkuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uFyizsnjzDwQ7kNvwHVEOdo&_nc_oc=AdrmTPrOlqqT8S7NnSl1wf6cJgfZm1-Bg-3y1YlOLkc7Uez4EJnMkHBE5otkqcGL6zE&_nc_zt=23&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=INvw4GSL2H6x3IGMMTvQaQ&_nc_ss=7bb8c&_nc_ct=FQQlABUKLDwVChUKAAAA&oh=00_AQapiGRFN--87_oAhLLx9UlhqWq841fzKtRh0IEvu5EYIQ&oe=6B367B58",
+  "logo": "https://res.cloudinary.com/ff1icofb/image/upload/v1798851110/logo_malcria.jpg",
+  "portada": "https://res.cloudinary.com/ff1icofb/image/upload/v1798851107/malcria_1.png",
   "descripcion": "En Granizados Malcría en Leticia disfrutas granizados, sodas y micheladas con sabores únicos para refrescar tus tardes. ¡Atrévete a probarlos!",
   "servicios": [
     "GRANIZADOS",
@@ -1156,8 +1160,12 @@ export const negocios = [
     "MICHELADAS"
   ],
   "galeria": [
-    "https://scontent-lim1-1.cdninstagram.com/v/t51.71878-15/938234707_2378322686326754_2592917124676050186_n.jpg?stp=c0.5x0.5f_dst-jpg_e35_p150x150_tt6_u&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiU1RPUlkuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=uFyizsnjzDwQ7kNvwHVEOdo&_nc_oc=AdrmTPrOlqqT8S7NnSl1wf6cJgfZm1-Bg-3y1YlOLkc7Uez4EJnMkHBE5otkqcGL6zE&_nc_zt=23&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=INvw4GSL2H6x3IGMMTvQaQ&_nc_ss=7bb8c&_nc_ct=FQQlABUKLDwVChUKAAAA&oh=00_AQapiGRFN--87_oAhLLx9UlhqWq841fzKtRh0IEvu5EYIQ&oe=6B367B58",
-    "https://scontent-lim1-1.cdninstagram.com/v/t51.82787-19/902954839_18080961587447786_5648694279145894976_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GFf-0TXqB57siTxAAEC0RdGEMWRObmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=Ni7B-QYG-N4Q7kNvwHe5AH1&_nc_oc=AdqzmTU7I7VWBmuPJbvU2u0-F0p30c4_Hb6GOJrJ8EjYCxjB3KaJHnth2LiJmmeD-d0&_nc_zt=24&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=OOueRLrbkf8kgSioLclikg&_nc_ss=7bb8c&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQb2pUmWtSnywNxZ9VcnEE3_g08ob5zk_B-EOKDrhdL4cw&oe=6B366E35"
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851106/malcria_3.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851106/malcria_4.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851107/malcria_6.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851107/malcria_5.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851107/malcria_1.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851107/malcria_2.png"
   ],
   "contacto": {
     "telefono": "3238505220",
@@ -1257,5 +1265,145 @@ export const negocios = [
     "Abrimos": "7 a.m.a 11p.m.",
     "festivos": "7 a.m.a 11p.m."
   }
+},
+{
+  "id": 25,
+  "slug": "nails-belleza-pau",
+  "nombre": "Uñas & Belleza Paula Caliz",
+  "categoria": "Belleza y Cuidado",
+  "categoriaId": "belleza",
+  "template": "general",
+  "verificado": true,
+  "destacado": true,
+  "rating": 4.8,
+  "logo": "https://res.cloudinary.com/ff1icofb/image/upload/v1798849157/pau_caliz.jpg",
+  "portada": "https://img.magnific.com/foto-gratis/higiene-cuidado-unas-secando-esmalte_23-2148766572.jpg?semt=ais_hybrid&w=740&q=80",
+  "descripcion": "Un manicure y pedicure no es solo aplicar esmalte; es dejar que tus manos y pies hablen por ti. ✨💅\n\nTrabajo con la paciencia, el detalle y la higiene de una clínica de uñas para ofrecerte un servicio impecable y de alta calidad. Porque la verdadera belleza empieza con unas uñas sanas. 🌿\n\n📲 ¡Agenda tu cita y dale a tus manos y pies el cuidado que merecen!",
+  "servicios": [
+    "Manicure clínico o combinado",
+    "Salud, cuidado profundo y estética segura",
+    "Pedicure clínico",
+    "Diseños para toda ocasión"
+  ],
+  "galeria": [
+    "https://spadeunascali.dondeseria.com/assets/unas_cali5.webp",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSewNsS1RqmI7R_GY3iPiMTMNoDTv6Xt83fnUHYr0MadmT0KPzyQScuvzo&s=10",
+    "https://dcx13p9dsx90t.cloudfront.net/uploads/attachment_images/501403/attachment_7f0370ead4fb0737.png",
+    "https://i.pinimg.com/236x/56/5c/2e/565c2e34eefff95d63c6b30194fe00a6.jpg"
+  ],
+  "contacto": {
+    "telefono": "312 3789453",
+    "whatsapp": "312 3789453",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "Leticia",
+    "departamento": "Amazonas",
+    "direccion": "cra9a_4-75 Barrio Porvenir",
+    "mapUrl": ""
+  },
+  "horario": {
+    "Abrimos": "Agenda tu cita. 💅🏼💖",
+    "festivos": ""
+  }
+},
+{
+  "id": 26,
+  "slug": "caffeto",
+  "nombre": "Caffeto☕",
+  "categoria": "Restaurantes y Comidas",
+  "categoriaId": "restaurantes",
+  "template": "general",
+  "verificado": true,
+  "destacado": false,
+  "rating": 5,
+  "logo": "https://res.cloudinary.com/ff1icofb/image/upload/v1798851993/caffeto_2.png",
+  "portada": "https://res.cloudinary.com/ff1icofb/image/upload/v1798851993/caffeto_4.png",
+  "descripcion": "Caffeto: Café, pan y amor en la triple frontera. Disfruta del mejor café colombiano frío o caliente, desayunos, almuerzos, cenas, sodas saborizadas y nuestro tradicional Migao de la casa en un ambiente cálido y familiar.",
+  "servicios": [
+    "DESAYUNOS",
+    "PANADERIA",
+    "BRANCH",
+    "LAUNCH",
+    "CAFÉ, PAN Y AMOR"
+  ],
+  "galeria": [
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851993/caffeto_7.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851993/caffeto_1.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851994/caffeto_3.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851992/caffeto_5.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798851993/caffeto_6.png"
+  ],
+  "contacto": {
+    "telefono": "3118177606",
+    "whatsapp": "3118177606",
+    "email": ""
+  },
+  "ubicacion": {
+    "ciudad": "LETICIA",
+    "departamento": "AMAZONAS",
+    "direccion": "Carrera 9 # 13-04 (detrás del Hospital), Leticia.",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d558.292700606677!2d-69.94251354530803!3d-4.208918909494434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f6b2b0d3213d%3A0x6a7295c6ecd044be!2sCl.%2013%20%23%209-36%2C%20Leticia%2C%20Amazonas!5e0!3m2!1ses-419!2sco!4v1798852220123!5m2!1ses-419!2sco"
+  },
+  "horario": {
+    "Abrimos": "Lunes a sábado de 7:00 a. m. a 8:30 p. m.",
+    "festivos": ""
+  },
+  "redes": {
+    "facebook": "",
+    "youtube": "",
+    "tiktok": "",
+    "instagram": "https://www.instagram.com/caffeto.leticia/",
+    "website": "https://caffeto-webapp.vercel.app/",
+  }
+},
+{
+  "id": 27,
+  "slug": "s-silvestre",
+  "nombre": "SSILVESTRE",
+  "categoria": "Postres y Helados",
+  "categoriaId": "postres",
+  "template": "general",
+  "verificado": true,
+  "destacado": false,
+  "rating": 5,
+  "logo": "https://scontent-lim1-1.cdninstagram.com/v/t51.82787-19/880459029_17967971940236682_8513733317553357680_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GBW9ejSK-dR4xtU-AHADLTlY2yZ2bmNDAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=pt7WSu4u5GsQ7kNvwEm3gO_&_nc_oc=Adp6qORDFiKypYkHDs_ISbfKk6UhoP2tMQFdeekzv7VKrSMIV126Kr6RUIZ__N6J1sQ&_nc_zt=24&_nc_ht=scontent-lim1-1.cdninstagram.com&_nc_gid=6_K6BxuyOHs298xbPSIPHQ&_nc_ss=7bbaf&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQZYNpwc3L9CyGBY4G1YMhI6Wc2eX6CAM68rfQtsc6i-5Q&oe=6B3E1540",
+  "portada": "https://lh3.googleusercontent.com/gps-cs/AAjk-COAOKRFfmufLsKDMkRrjOz6lG8bjYL63kNy5fRn369gvow-lQTcn-sNpF5bJZPMe_w04_CUbwYoHDRFS3tm5QY_ajLqbWDRnTo8YXujYYV-nwZw-OmApRuxedgFp5BsQsRZbsxM=w750-h606-p-k-no",
+  "descripcion": "Nacemos de la Amazonía y de nuestro amor por crear. Diseñamos camisas artesanales para dama y caballero, bolsos ecológicos y piezas con identidad. Creamos sabores únicos con nuestros Purichis Gourmet y helados artesanales, además de aceites de coco y castaña, chorizos de pirarucú y refrigerios para momentos especiales.\nAmazonía que se viste, se saborea y se vive. 🌿✨",
+  "servicios": [
+    "HELADOS",
+    "PURICHIS",
+    "SABORES DE LA REGION",
+    "EXPERIENCIAS DELICIOSAS"
+  ],
+  "galeria": [
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798853867/iamge.jpg",
+    "https://lh3.googleusercontent.com/gps-cs/AAjk-CMvWb4VurLlR5ehuFPDJpX-hj0mTqwBh-lgK1N2ebQEm9rTatktrhIX-7bGz34seTaEVn3RCQycNP49TpbFavsh_2Koucxg5N1M4R_WmXABpyWjXkWEnM46iYL2VtVJLyQnV8teK_s8NRz7=w750-h1235-p-k-no",
+    "https://lh3.googleusercontent.com/gps-cs/AAjk-CMhLWgl0PpWpbgYtsKqp057bvRpUEXKSHw0Tj6P4Br9QdwDNUT2jutfUoweENA51hRind-pfonLTOXvL41fMxBmt6MRTtG3wJpxSaJ2UYqoSrnj7_tOW2iR6sjlP1YwgAVYpDzxAg=w750-h1235-p-k-no",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798853847/ss_1.png",
+    "https://res.cloudinary.com/ff1icofb/image/upload/v1798853854/ss_2.png"
+  ],
+  "contacto": {
+    "telefono": "311 8097324",
+    "whatsapp": "311 8097324",
+    "email": "ssilvestre.contacto@gmail.com"
+  },
+  "ubicacion": {
+    "ciudad": "LETICIA",
+    "departamento": "AMAZONAS",
+    "direccion": "Cl. 6 #9/60, Leticia, Amazonas",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.01363377285!2d-69.9408432!3d-4.2175983!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91f2f13b2fb7d637%3A0x5f95c7d8a430954f!2sSSILVESTRE!5e0!3m2!1ses-419!2sco!4v1798853557842!5m2!1ses-419!2sco"
+  },
+  "horario": {
+    "Abrimos": "Lunes a sábado: 9:00 am - 9:00 pm",
+    "festivos": "Domingos y festivos: 9:00 am - 9:00 pm"
+  },
+    "redes": {
+    "facebook": "https://www.facebook.com/people/Purichis-Gourmet-Helados-SSilvestre/61560708301463/",
+    "youtube": "",
+    "tiktok": "",
+    "instagram": "https://www.instagram.com/heladossilvestre/",
+    "website": ""
+  },
 },
 ];

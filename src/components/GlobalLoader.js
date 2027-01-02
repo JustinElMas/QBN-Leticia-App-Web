@@ -2,13 +2,13 @@
 const logoNavidad = "/media/qbn-Navidad.png";
 
 const LOADING_MESSAGES = [
-  "Natillas y Buñuelos una delicia",
-  "Navidad en familia es lo mejor",
-  "Anton tiru riru riru Anton tiro riru ra",
+  "Feliz Año Nuevo 2027 💫🌟",
+  "Sin salir de casa, mira negocios",
+  "Productos con descuentos",
+  "Desayunos, almuerzo y cena",
   "Nuestra primera Navidad Juntos",
-  "A la nanita Na Na Nanita Ea",
   "Feliz Navidad a toda la paisanda",
-  "Que tu bolsillo disfrute la Navidad, el resto QBN",
+  "Que tu bolsillo disfrute, el resto QBN",
   "Feliz Navidad Para Todos",
   "De Leticia Pa la Triple Frontera",
   "Sabores de la región y mucho más",

@@ -14,7 +14,7 @@ export const categorias = [
   {
     "id": "belleza",
     "nombre": "Belleza y Cuidado",
-    "icon": "✂️",
+    "icon": "💅🏼",
     "bgColor": "#fce7f3"
   },
   {
@@ -170,7 +170,7 @@ export const categorias = [
   {
     "id": "salones-de-belleza",
     "nombre": "Salones de Belleza",
-    "icon": "💅",
+    "icon": "💆🏼‍♀️",
     "bgColor": "#f3f3f3"
   },
   {
